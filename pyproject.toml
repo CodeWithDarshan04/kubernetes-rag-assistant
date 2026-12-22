@@ -1,0 +1,36 @@
+[project]
+name = "appmixo"
+version = "0.1.0"
+description = "Kubernetes documentation RAG service (AppMixo hiring assessment)"
+readme = "README.md"
+authors = [
+    { name = "Darshan Dadhaniya", email = "114186037+CodeWithDarshan04@users.noreply.github.com" }
+]
+requires-python = ">=3.11"
+# Primary dependency list is maintained in `requirements.txt`.
+# Keep these in sync if using `uv sync` / `uv run`.
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "pydantic>=2.7",
+    "python-dotenv>=1.0",
+    "requests>=2.32",
+    "beautifulsoup4>=4.12",
+    "sentence-transformers>=3.0",
+    "chromadb>=0.5.5",
+    "google-genai>=1.5.0",
+    "streamlit>=1.38",
+    "pytest>=8.0",
+    "httpx>=0.27",
+    "ragas>=0.4.4",
+    "jsonref>=1.1.0,<2.0.0",
+]
+
+# This is an application run with `python -m src.<package>.<module>`, not an installable
+# package: uv only installs the dependencies and does not try to build it.
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

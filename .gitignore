@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+
+# Generated data (rebuild with: uv run python -m src.scraping.scraper && uv run python -m src.database.indexer)
+chroma_db/
+data/raw_html/*
+!data/raw_html/.gitkeep
+data/index_manifest.json
+data/index_manifest.tmp
+
+# Local backups
+.backup_before_fixes/

@@ -1,0 +1,1808 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-22T12:59:55+00:00",
+    "dataset_path": "C:\\Users\\ASUS\\OneDrive\\Desktop\\AppMixo\\evaluation\\ragas_eval_dataset.json",
+    "valid_records": 20,
+    "invalid_records": 0,
+    "invalid_record_errors": [],
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "llm_model": "gemini-3.5-flash-lite",
+    "top_k": 5,
+    "similarity_threshold": 0.6,
+    "mode": "full-ragas"
+  },
+  "ragas_metrics": {
+    "judge_model": "gemini-3.5-flash-lite",
+    "dataset_samples": 15,
+    "samples_evaluated": 10,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9317,
+      "context_precision": 0.6875,
+      "context_recall": 0.9643,
+      "answer_correctness": 0.7032
+    },
+    "scored_counts": {
+      "faithfulness": 4,
+      "answer_relevancy": 6,
+      "context_precision": 4,
+      "context_recall": 7,
+      "answer_correctness": 8
+    },
+    "error_count": 46
+  },
+  "retrieval_metrics": {
+    "k": 5,
+    "total_in_scope_evaluated": 15,
+    "recall_at_k": 0.9667,
+    "precision_at_k": 0.96,
+    "retrieval_success_count": 15,
+    "retrieval_failure_count": 0,
+    "hit_rate_percent": 100.0,
+    "failures": []
+  },
+  "refusal_metrics": {
+    "total_out_of_scope": 5,
+    "correct_refusals": 5,
+    "incorrect_refusals": 0,
+    "out_of_scope_errors": 0,
+    "refusal_accuracy_percent": 100.0,
+    "total_in_scope": 15,
+    "false_refusals": 0,
+    "false_refusal_rate_percent": 0.0,
+    "failures": []
+  },
+  "failure_analysis": [],
+  "ragas_errors": [
+    {
+      "id": "r02",
+      "metric": "faithfulness",
+      "error": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    },
+    {
+      "id": "r02",
+      "metric": "answer_relevancy",
+      "error": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    },
+    {
+      "id": "r03",
+      "metric": "faithfulness",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r03",
+      "metric": "answer_relevancy",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r03",
+      "metric": "context_precision",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r03",
+      "metric": "context_recall",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r03",
+      "metric": "answer_correctness",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r04",
+      "metric": "faithfulness",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r04",
+      "metric": "answer_relevancy",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r04",
+      "metric": "context_precision",
+      "error": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    },
+    {
+      "id": "r04",
+      "metric": "context_recall",
+      "error": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    },
+    {
+      "id": "r05",
+      "metric": "context_precision",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r07",
+      "metric": "answer_relevancy",
+      "error": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    },
+    {
+      "id": "r07",
+      "metric": "context_precision",
+      "error": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    },
+    {
+      "id": "r07",
+      "metric": "context_recall",
+      "error": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    },
+    {
+      "id": "r08",
+      "metric": "faithfulness",
+      "error": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    },
+    {
+      "id": "r08",
+      "metric": "context_precision",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r08",
+      "metric": "context_recall",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r08",
+      "metric": "answer_correctness",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r09",
+      "metric": "faithfulness",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r09",
+      "metric": "answer_relevancy",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r09",
+      "metric": "context_precision",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r09",
+      "metric": "context_recall",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r09",
+      "metric": "answer_correctness",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r10",
+      "metric": "faithfulness",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r10",
+      "metric": "answer_relevancy",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r10",
+      "metric": "context_precision",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r10",
+      "metric": "context_recall",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r10",
+      "metric": "answer_correctness",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r11",
+      "metric": "faithfulness",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r11",
+      "metric": "answer_relevancy",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r11",
+      "metric": "context_precision",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r11",
+      "metric": "context_recall",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r11",
+      "metric": "answer_correctness",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r12",
+      "metric": "faithfulness",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r12",
+      "metric": "answer_relevancy",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r12",
+      "metric": "context_precision",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r13",
+      "metric": "faithfulness",
+      "error": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    },
+    {
+      "id": "r13",
+      "metric": "context_precision",
+      "error": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    },
+    {
+      "id": "r13",
+      "metric": "answer_correctness",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r14",
+      "metric": "faithfulness",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r14",
+      "metric": "answer_relevancy",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r14",
+      "metric": "context_precision",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r14",
+      "metric": "context_recall",
+      "error": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+    },
+    {
+      "id": "r14",
+      "metric": "answer_correctness",
+      "error": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    },
+    {
+      "id": "r15",
+      "metric": "faithfulness",
+      "error": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    }
+  ],
+  "records": [
+    {
+      "id": "r01",
+      "topic": "Workloads",
+      "difficulty": "simple",
+      "in_scope": true,
+      "expected_refused": false,
+      "question": "Which built-in workload resources does Kubernetes provide for running applications?",
+      "ground_truth": "Kubernetes provides Deployment and ReplicaSet (replacing ReplicationController) for stateless workloads, StatefulSet for Pods that track state and need persistent storage or distinct identity, DaemonSet for node-local Pods on matching nodes, and Job and CronJob for tasks that run to completion once or on a schedule.",
+      "expected_source": [
+        "https://kubernetes.io/docs/concepts/workloads/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/"
+      ],
+      "warnings": [],
+      "retrieved_contexts": [
+        "Workloads\n\nUnderstand Pods, the smallest deployable compute object in Kubernetes, and the higher-level abstractions that help you to run them.\n\nA workload is an application running on Kubernetes. Whether your workload is a single component or several that work together, on Kubernetes you run it inside a set of pods. In Kubernetes, a Pod represents a set of one or more running containers on your cluster.\n\nKubernetes pods have a defined lifecycle. For example, once a pod is running in your cluster then a critical fault on the node where that pod is running means that all the pods on that node fail. Kubernetes treats that level of failure as final: you would need to create a new Pod to recover, even if the node later becomes healthy.\n\nHowever, to make life considerably easier, you don't need to manage each Pod directly. Instead, you can use workload resources that manage a set of pods on your behalf. These resources configure controllers that make sure the right number of the right kind of pod are running, to match the state you specified.\n\nKubernetes provides several built-in workload resources:",
+        "Workload Management\n\nKubernetes provides several built-in APIs for declarative management of your workloads and the components of those workloads.\n\nUltimately, your applications run as containers inside Pods; however, managing individual Pods would be a lot of effort. For example, if a Pod fails, you probably want to run a new Pod to replace it. Kubernetes can do that for you.\n\nYou use the Kubernetes API to create a workload object that represents a higher abstraction level than a Pod, and then the Kubernetes control plane automatically manages Pod objects on your behalf, based on the specification for the workload object you defined.\n\nThe built-in APIs for managing workloads are:\n\nDeployment (and, indirectly, ReplicaSet), the most common way to run an application on your cluster. Deployment is a good fit for managing a stateless application workload on your cluster, where any Pod in the Deployment is interchangeable and can be replaced if needed. (Deployments are a replacement for the legacy ReplicationController API).",
+        "Pods > Workload resources for managing pods\n\nUsually you don't need to create Pods directly, even singleton Pods. Instead, create them using workload resources such as Deployment or Job. If your Pods need to track state, consider the StatefulSet resource.\n\nEach Pod is meant to run a single instance of a given application. If you want to scale your application horizontally (to provide more overall resources by running more instances), you should use multiple Pods, one for each instance. In Kubernetes, this is typically referred to as replication. Replicated Pods are usually created and managed as a group by a workload resource and its controller.\n\nSee Pods and controllers for more information on how Kubernetes uses workload resources, and their controllers, to implement application scaling and auto-healing.\n\nPods natively provide two kinds of shared resources for their constituent containers: networking and storage.",
+        "Workloads > What's next\n\nAs well as reading about each API kind for workload management, you can read how to do specific tasks:\n\n- Run a stateless application using a Deployment\n- Run a stateful application either as a single instance or as a replicated set\n- Run automated tasks with a CronJob\n\nTo learn about Kubernetes' mechanisms for separating code from configuration, visit Configuration.\n\nThere are two supporting concepts that provide backgrounds about how Kubernetes manages pods for applications:\n\n- Garbage collection tidies up objects from your cluster after their owning resource has been removed.\n- The time-to-live after finished controller removes Jobs once a defined time has passed since they completed.\n\nOnce your application is running, you might want to make it available on the internet as a Service or, for web application only, using an Ingress.",
+        "Workloads\n\n...cluster networking, it might help you to manage the node, or it could provide optional behavior that enhances the container platform you are running.\n\n- Job and CronJob provide different ways to define tasks that run to completion and then stop. You can use a Job to define a task that runs to completion, just once. You can use a CronJob to run the same Job multiple times according a schedule.\n\nIn the wider Kubernetes ecosystem, you can find third-party workload resources that provide additional behaviors. Using a custom resource definition, you can add in a third-party workload resource if you want a specific behavior that's not part of Kubernetes' core. For example, if you wanted to run a group of Pods for your application but stop work unless all the Pods are available (perhaps for some high-throughput distributed task), then you can implement or install an extension that does provide that feature."
+      ],
+      "retrieved_urls": [
+        "https://kubernetes.io/docs/concepts/workloads/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/",
+        "https://kubernetes.io/docs/concepts/workloads/pods/",
+        "https://kubernetes.io/docs/concepts/workloads/",
+        "https://kubernetes.io/docs/concepts/workloads/"
+      ],
+      "retrieved_sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/",
+          "title": "Workloads",
+          "section": "Workloads",
+          "score": 0.8427
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/",
+          "title": "Workload Management",
+          "section": "Workload Management",
+          "score": 0.8512
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+          "title": "Pods",
+          "section": "Workload resources for managing pods",
+          "score": 0.8022
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/",
+          "title": "Workloads",
+          "section": "What's next",
+          "score": 0.8292
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/",
+          "title": "Workloads",
+          "section": "Workloads",
+          "score": 0.7581
+        }
+      ],
+      "top_score": 0.8512,
+      "retrieval_error": null,
+      "generated_answer": "Kubernetes provides several built-in workload resources:\n- Deployment (and, indirectly, ReplicaSet), which is a good fit for managing a stateless application workload [1].\n- StatefulSet, which should be considered if your Pods need to track state [2].\n- Job and CronJob, which provide different ways to define tasks that run to completion and then stop [3].",
+      "actual_refused": false,
+      "refusal_reason": null,
+      "answer_error": null,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.8,
+      "retrieval_hit": true,
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9753,
+        "context_precision": 0.0,
+        "context_recall": 0.75,
+        "answer_correctness": 0.7258
+      },
+      "ragas_errors": {}
+    },
+    {
+      "id": "r02",
+      "topic": "Pods",
+      "difficulty": "simple",
+      "in_scope": true,
+      "expected_refused": false,
+      "question": "What is a Pod in Kubernetes, and what are the two main ways Pods are used?",
+      "ground_truth": "A Pod is the smallest deployable compute object in Kubernetes and represents one or more running containers sharing Linux namespaces, cgroups, and filesystem volumes. Pods are mainly used either to run a single container (the most common one-container-per-Pod model) or to run multiple tightly coupled containers that need to share resources as one cohesive unit.",
+      "expected_source": [
+        "https://kubernetes.io/docs/concepts/workloads/pods/"
+      ],
+      "warnings": [],
+      "retrieved_contexts": [
+        "Pods > What is a Pod?\n\nPods in a Kubernetes cluster are used in two main ways:\n\n- **Pods that run a single container**. The \"one-container-per-Pod\" model is the most common Kubernetes use case; in this case, you can think of a Pod as a wrapper around a single container; Kubernetes manages Pods rather than managing the containers directly.\n- **Pods that run multiple containers that need to work together**. A Pod can encapsulate an application composed of multiple co-located containers that are tightly coupled and need to share resources. These co-located containers form a single cohesive unit.Grouping multiple co-located and co-managed containers in a single Pod is a relatively advanced use case. You should use this pattern only in specific instances in which your containers are tightly coupled.You don't need to run multiple containers to provide replication (for resilience or capacity); if you need multiple replicas, see Workload management.",
+        "Pods > Pods with multiple containers\n\nPods are designed to support multiple cooperating processes (as containers) that form a cohesive unit of service. The containers in a Pod are automatically co-located and co-scheduled on the same physical or virtual machine in the cluster. The containers can share resources and dependencies, communicate with one another, and coordinate when and how they are terminated.\n\nPods in a Kubernetes cluster are used in two main ways:",
+        "Pods > Pods with multiple containers\n\nPods in a Kubernetes cluster are used in two main ways:\n\n- **Pods that run a single container**. The \"one-container-per-Pod\" model is the most common Kubernetes use case; in this case, you can think of a Pod as a wrapper around a single container; Kubernetes manages Pods rather than managing the containers directly.\n- **Pods that run multiple containers that need to work together**. A Pod can encapsulate an application composed of multiple co-located containers that are tightly coupled and need to share resources. These co-located containers form a single cohesive unit of service—for example, one container serving data stored in a shared volume to the public, while a separate sidecar container refreshes or updates those files. The Pod wraps these containers, storage resources, and an ephemeral network identity together as a single unit.\n\nFor example, you might have a container that acts as a web server for files in a shared volume, and a separate sidecar container that updates those files from a remote source, as in the following diagram:\n\nSome Pods have init containers as well as app containers. By default, init containers run and complete before the app containers are started.",
+        "Pods > What is a Pod?\n\n> **Note:**\n>\n> You need to install a container runtime into each node in the cluster so that Pods can run there.\n\nThe shared context of a Pod is a set of Linux namespaces, cgroups, and potentially other facets of isolation - the same things that isolate a container. Within a Pod's context, the individual applications may have further sub-isolations applied.\n\nA Pod is similar to a set of containers with shared namespaces and shared filesystem volumes.\n\nPods in a Kubernetes cluster are used in two main ways:",
+        "Pods > What's next\n\n- Learn about the lifecycle of a Pod.\n- Read about PodDisruptionBudget and how you can use it to manage application availability during disruptions.\n- Pod is a top-level resource in the Kubernetes REST API. The Pod object definition describes the object in detail.\n- The Distributed System Toolkit: Patterns for Composite Containers explains common layouts for Pods with more than one container.\n- Read about Pod topology spread constraints\n- Read Advanced Pod Configuration to learn the topic in detail. That page covers aspects of Pod configuration beyond the essentials, including:\n  - PriorityClasses\n  - RuntimeClasses\n  - advanced ways to configure scheduling: the way that Kubernetes decides which node a Pod should run on.\n\nTo understand the context for why Kubernetes wraps a common Pod API in other resources (such as StatefulSets or Deployments), you can read about the prior art, including:\n\n- Aurora\n- Borg\n- Marathon\n- Omega\n- Tupperware."
+      ],
+      "retrieved_urls": [
+        "https://kubernetes.io/docs/concepts/workloads/pods/",
+        "https://kubernetes.io/docs/concepts/workloads/pods/",
+        "https://kubernetes.io/docs/concepts/workloads/pods/",
+        "https://kubernetes.io/docs/concepts/workloads/pods/",
+        "https://kubernetes.io/docs/concepts/workloads/pods/"
+      ],
+      "retrieved_sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+          "title": "Pods",
+          "section": "What is a Pod?",
+          "score": 0.8834
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+          "title": "Pods",
+          "section": "Pods with multiple containers",
+          "score": 0.8404
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+          "title": "Pods",
+          "section": "Pods with multiple containers",
+          "score": 0.86
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+          "title": "Pods",
+          "section": "What is a Pod?",
+          "score": 0.831
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+          "title": "Pods",
+          "section": "What's next",
+          "score": 0.8509
+        }
+      ],
+      "top_score": 0.8834,
+      "retrieval_error": null,
+      "generated_answer": "A Pod is similar to a set of containers with shared namespaces and shared filesystem volumes [1]. The shared context of a Pod is a set of Linux namespaces, cgroups, and potentially other facets of isolation [1]. \n\nPods in a Kubernetes cluster are used in two main ways:\n1. **Pods that run a single container**: The \"one-container-per-Pod\" model where a Pod acts as a wrapper around a single container, and Kubernetes manages the Pods rather than the containers directly [1].\n2. **Pods that run multiple containers that need to work together**: Encapsulating an application composed of multiple co-located, tightly coupled containers that share resources and form a single cohesive unit [1].",
+      "actual_refused": false,
+      "refusal_reason": null,
+      "answer_error": null,
+      "recall_at_k": 1.0,
+      "precision_at_k": 1.0,
+      "retrieval_hit": true,
+      "ragas": {
+        "faithfulness": null,
+        "answer_relevancy": null,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_correctness": 0.9338
+      },
+      "ragas_errors": {
+        "faithfulness": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+        "answer_relevancy": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      }
+    },
+    {
+      "id": "r03",
+      "topic": "Controllers",
+      "difficulty": "moderate",
+      "in_scope": true,
+      "expected_refused": false,
+      "question": "What is the difference between a Deployment, a StatefulSet, and a DaemonSet in Kubernetes workload management?",
+      "ground_truth": "A Deployment (with ReplicaSet) fits stateless applications where any Pod is interchangeable and replaceable. A StatefulSet manages Pods that rely on a distinct identity or persistent storage such as a PersistentVolume. A DaemonSet defines node-local Pods (like networking or storage drivers) that run on every matching node in the cluster.",
+      "expected_source": [
+        "https://kubernetes.io/docs/concepts/workloads/controllers/",
+        "https://kubernetes.io/docs/concepts/workloads/"
+      ],
+      "warnings": [],
+      "retrieved_contexts": [
+        "Workloads\n\n- Deployment and ReplicaSet (replacing the legacy resource ReplicationController). Deployment is a good fit for managing a stateless application workload on your cluster, where any Pod in the Deployment is interchangeable and can be replaced if needed. - StatefulSet lets you run one or more related Pods that do track state somehow. For example, if your workload records data persistently, you can run a StatefulSet that matches each Pod with a PersistentVolume. Your code, running in the Pods for that StatefulSet, can replicate data to other Pods in the same StatefulSet to improve overall resilience. - DaemonSet defines Pods that provide facilities that are local to nodes. Every time you add a node to your cluster that matches the specification in a DaemonSet, the control plane schedules a Pod for that DaemonSet onto the new node. Each pod in a DaemonSet performs a job similar to a system daemon on a classic Unix / POSIX server. A DaemonSet might be fundamental to the operation of your cluster, such as a plugin to run cluster networking, it might help you to manage the node, or it could provide optional behavior that enhances the container platform you are running.",
+        "Workload Management\n\n...any Pod in the Deployment is interchangeable and can be replaced if needed. (Deployments are a replacement for the legacy ReplicationController API).\n\nA StatefulSet lets you manage one or more Pods – all running the same application code – where the Pods rely on having a distinct identity. This is different from a Deployment where the Pods are expected to be interchangeable. The most common use for a StatefulSet is to be able to make a link between its Pods and their persistent storage. For example, you can run a StatefulSet that associates each Pod with a PersistentVolume. If one of the Pods in the StatefulSet fails, Kubernetes makes a replacement Pod that is connected to the same PersistentVolume.",
+        "Workload Management\n\n...a PersistentVolume. If one of the Pods in the StatefulSet fails, Kubernetes makes a replacement Pod that is connected to the same PersistentVolume.\n\nA DaemonSet defines Pods that provide facilities that are local to a specific node; for example, a driver that lets containers on that node access a storage system. You use a DaemonSet when the driver, or other node-level service, has to run on the node where it's useful. Each Pod in a DaemonSet performs a role similar to a system daemon on a classic Unix / POSIX server. A DaemonSet might be fundamental to the operation of your cluster, such as a plugin to let that node access cluster networking, it might help you to manage the node, or it could provide less essential facilities that enhance the container platform you are running. You can run DaemonSets (and their pods) across every node in your cluster, or across just a subset (for example, only install the GPU accelerator driver on nodes that have a GPU installed).\n\nYou can use a Job and / or a CronJob to define tasks that run to completion and then stop. A Job represents a one-off task, whereas each CronJob repeats according to a schedule.\n\nOther topics in this section:",
+        "Workload Management\n\nKubernetes provides several built-in APIs for declarative management of your workloads and the components of those workloads.\n\nUltimately, your applications run as containers inside Pods; however, managing individual Pods would be a lot of effort. For example, if a Pod fails, you probably want to run a new Pod to replace it. Kubernetes can do that for you.\n\nYou use the Kubernetes API to create a workload object that represents a higher abstraction level than a Pod, and then the Kubernetes control plane automatically manages Pod objects on your behalf, based on the specification for the workload object you defined.\n\nThe built-in APIs for managing workloads are:\n\nDeployment (and, indirectly, ReplicaSet), the most common way to run an application on your cluster. Deployment is a good fit for managing a stateless application workload on your cluster, where any Pod in the Deployment is interchangeable and can be replaced if needed. (Deployments are a replacement for the legacy ReplicationController API).",
+        "Pods > Pod templates\n\nModifying the pod template or switching to a new pod template has no direct effect on the Pods that already exist. If you change the pod template for a workload resource, that resource needs to create replacement Pods that use the updated template.\n\nFor example, the StatefulSet controller ensures that the running Pods match the current pod template for each StatefulSet object. If you edit the StatefulSet to change its pod template, the StatefulSet starts to create new Pods based on the updated template. Eventually, all of the old Pods are replaced with new Pods, and the update is complete.\n\nEach workload resource implements its own rules for handling changes to the Pod template. If you want to read more about StatefulSet specifically, read Update strategy in the StatefulSet Basics tutorial.\n\nOn Nodes, the kubelet does not directly observe or manage any of the details around pod templates and updates; those details are abstracted away. That abstraction and separation of concerns simplifies system semantics, and makes it feasible to extend the cluster's behavior without changing existing code."
+      ],
+      "retrieved_urls": [
+        "https://kubernetes.io/docs/concepts/workloads/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/",
+        "https://kubernetes.io/docs/concepts/workloads/pods/"
+      ],
+      "retrieved_sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/",
+          "title": "Workloads",
+          "section": "Workloads",
+          "score": 0.8877
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/",
+          "title": "Workload Management",
+          "section": "Workload Management",
+          "score": 0.8676
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/",
+          "title": "Workload Management",
+          "section": "Workload Management",
+          "score": 0.85
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/",
+          "title": "Workload Management",
+          "section": "Workload Management",
+          "score": 0.7899
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+          "title": "Pods",
+          "section": "Pod templates",
+          "score": 0.7736
+        }
+      ],
+      "top_score": 0.8877,
+      "retrieval_error": null,
+      "generated_answer": "Based on the provided context, the differences are:\n\n* **Deployment**: A good fit for managing a stateless application workload where any Pod in the Deployment is interchangeable and can be replaced if needed [1][2]. (Deployments replace the legacy ReplicationController API [1][2]).\n* **StatefulSet**: Lets you manage one or more related Pods that track state or rely on having a distinct identity (unlike a Deployment where Pods are interchangeable) [1][2]. Pods in a StatefulSet can be matched/connected to a PersistentVolume, and code running in the Pods can replicate data to other Pods in the same StatefulSet to improve resilience [1][2].\n* **DaemonSet**: Defines Pods that provide facilities local to nodes (or a specific node), performing a role similar to a system daemon on a classic Unix/POSIX server [1][2]. The control plane schedules a Pod for that DaemonSet onto a new node every time a matching node is added, and they can run across every node in the cluster or just a subset [1][2].",
+      "actual_refused": false,
+      "refusal_reason": null,
+      "answer_error": null,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.8,
+      "retrieval_hit": true,
+      "ragas": {
+        "faithfulness": null,
+        "answer_relevancy": null,
+        "context_precision": null,
+        "context_recall": null,
+        "answer_correctness": null
+      },
+      "ragas_errors": {
+        "faithfulness": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "answer_relevancy": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "context_precision": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "context_recall": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "answer_correctness": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+      }
+    },
+    {
+      "id": "r04",
+      "topic": "Deployments",
+      "difficulty": "simple",
+      "in_scope": true,
+      "expected_refused": false,
+      "question": "How do I roll back a Deployment to the previous revision or a specific revision?",
+      "ground_truth": "Run `kubectl rollout undo deployment/nginx-deployment` to roll back to the previous revision. To roll back to a specific revision, pass `--to-revision=<number>`, for example `kubectl rollout undo deployment/nginx-deployment --to-revision=2`.",
+      "expected_source": [
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+      ],
+      "warnings": [],
+      "retrieved_contexts": [
+        "Deployments > Rolling Back to a Previous Revision\n\nFollow the steps given below to rollback the Deployment from the current version to the previous version, which is version 2.\n\n1. Now you've decided to undo the current rollout and rollback to the previous revision:\n\n```shell\nkubectl rollout undo deployment/nginx-deployment\n```\n\nThe output is similar to this:\n\n`deployment.apps/nginx-deployment rolled back `\n\nAlternatively, you can rollback to a specific revision by specifying it with `--to-revision`:\n\n```shell\nkubectl rollout undo deployment/nginx-deployment --to-revision=2\n```\n\nThe output is similar to this:\n\n`deployment.apps/nginx-deployment rolled back `\n\nFor more details about rollout related commands, read `kubectl rollout`.The Deployment is now rolled back to a previous stable revision. As you can see, a `DeploymentRollback` event for rolling back to revision 2 is generated from Deployment controller.\n2. Check if the rollback was successful and the Deployment is running as expected, run:\n\n```shell\nkubectl get deployment nginx-deployment\n```\n\nThe output is similar to this:\n\n`NAME READY UP-TO-DATE AVAILABLE AGE nginx-deployment 3/3 3 3 30m `",
+        "Deployments > Rolling Back a Deployment\n\nSometimes, you may want to rollback a Deployment; for example, when the Deployment is not stable, such as crash looping. By default, all of the Deployment's rollout history is kept in the system so that you can rollback anytime you want (you can change that by modifying revision history limit).\n\n> **Note:**\n>\n> A Deployment's revision is created when a Deployment's rollout is triggered. This means that the new revision is created if and only if the Deployment's Pod template (`.spec.template`) is changed, for example if you update the labels or container images of the template. Other updates, such as scaling the Deployment, do not create a Deployment revision, so that you can facilitate simultaneous manual- or auto-scaling. This means that when you roll back to an earlier revision, only the Deployment's Pod template part is rolled back.\n\n- Suppose that you made a typo while updating the Deployment, by putting the image name as `nginx:1.161` instead of `nginx:1.16.1`:\n\n```shell\nkubectl set image deployment/nginx-deployment nginx=nginx:1.161\n```\n\nThe output is similar to this:\n\n`deployment.apps/nginx-deployment image updated `",
+        "Deployments > Rolling Back to a Previous Revision\n\n`NAME READY UP-TO-DATE AVAILABLE AGE nginx-deployment 3/3 3 3 30m `\n\n3. Get the description of the Deployment:\n\n```shell\nkubectl describe deployment nginx-deployment\n```\n\nThe output is similar to this:",
+        "Deployments > Clean up Policy\n\nYou can set `.spec.revisionHistoryLimit` field in a Deployment to specify how many old ReplicaSets for this Deployment you want to retain. The rest will be garbage-collected in the background. By default, it is 10.\n\n> **Note:**\n>\n> Explicitly setting this field to 0, will result in cleaning up all the history of your Deployment thus that Deployment will not be able to roll back.\n\nThe cleanup only starts **after** a Deployment reaches a complete state. If you set `.spec.revisionHistoryLimit` to 0, any rollout nonetheless triggers creation of a new ReplicaSet before Kubernetes removes the old one.\n\nEven with a non-zero revision history limit, you can have more ReplicaSets than the limit you configure. For example, if pods are crash looping, and there are multiple rolling updates events triggered over time, you might end up with more ReplicaSets than the `.spec.revisionHistoryLimit` because the Deployment never reaches a complete state.",
+        "Deployments > Rolling Back to a Previous Revision\n\n...Scaled down replica set nginx-deployment-75675f5897 to 2 Normal ScalingReplicaSet 11m deployment-controller Scaled up replica set\n\nnginx-deployment-c4747d96c to 2 Normal ScalingReplicaSet 11m deployment-controller Scaled down replica set nginx-deployment-75675f5897 to 1 Normal ScalingReplicaSet 11m deployment-controller Scaled up replica set nginx-deployment-c4747d96c to 3 Normal ScalingReplicaSet 11m deployment-controller Scaled down replica set nginx-deployment-75675f5897 to 0 Normal ScalingReplicaSet 11m deployment-controller Scaled up replica set nginx-deployment-595696685f to 1 Normal DeploymentRollback 15s deployment-controller Rolled back deployment \"nginx-deployment\" to revision 2 Normal ScalingReplicaSet 15s deployment-controller Scaled down replica set nginx-deployment-595696685f to 0 `"
+      ],
+      "retrieved_urls": [
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+      ],
+      "retrieved_sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "title": "Deployments",
+          "section": "Rolling Back to a Previous Revision",
+          "score": 0.8546
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "title": "Deployments",
+          "section": "Rolling Back a Deployment",
+          "score": 0.8503
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "title": "Deployments",
+          "section": "Rolling Back to a Previous Revision",
+          "score": 0.7724
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "title": "Deployments",
+          "section": "Clean up Policy",
+          "score": 0.7732
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "title": "Deployments",
+          "section": "Rolling Back to a Previous Revision",
+          "score": 0.7701
+        }
+      ],
+      "top_score": 0.8546,
+      "retrieval_error": null,
+      "generated_answer": "To undo the current rollout and rollback to the previous version, run [1]:\n\n```shell\nkubectl rollout undo deployment/nginx-deployment\n```\n\nAlternatively, you can rollback to a specific revision by specifying it with `--to-revision` [1]:\n\n```shell\nkubectl rollout undo deployment/nginx-deployment --to-revision=2\n```",
+      "actual_refused": false,
+      "refusal_reason": null,
+      "answer_error": null,
+      "recall_at_k": 1.0,
+      "precision_at_k": 1.0,
+      "retrieval_hit": true,
+      "ragas": {
+        "faithfulness": null,
+        "answer_relevancy": null,
+        "context_precision": null,
+        "context_recall": null,
+        "answer_correctness": 0.9898
+      },
+      "ragas_errors": {
+        "faithfulness": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "answer_relevancy": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "context_precision": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+        "context_recall": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      }
+    },
+    {
+      "id": "r05",
+      "topic": "Deployments",
+      "difficulty": "moderate",
+      "in_scope": true,
+      "expected_refused": false,
+      "question": "How do I scale a Deployment using kubectl, and what does maxUnavailable control during a RollingUpdate?",
+      "ground_truth": "Scale a Deployment with `kubectl scale deployment/nginx-deployment --replicas=10` (or autoscale with `kubectl autoscale`). During a RollingUpdate, `.spec.strategy.rollingUpdate.maxUnavailable` sets the maximum number or percentage of Pods that can be unavailable during the update; it defaults to 25% and cannot be 0 if `maxSurge` is 0.",
+      "expected_source": [
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+      ],
+      "warnings": [],
+      "retrieved_contexts": [
+        "Deployments > Rolling Update Deployment\n\nThe Deployment updates Pods in a rolling update fashion (gradually scale down the old ReplicaSets and scale up the new one) when `.spec.strategy.type==RollingUpdate`. You can specify `maxUnavailable` and `maxSurge` to control the rolling update process.\n\n**Max Unavailable**\n\n`.spec.strategy.rollingUpdate.maxUnavailable` is an optional field that specifies the maximum number of Pods that can be unavailable during the update process. The value can be an absolute number (for example, 5) or a percentage of desired Pods (for example, 10%). The absolute number is calculated from percentage by rounding down. The value cannot be 0 if `.spec.strategy.rollingUpdate.maxSurge` is 0. The default value is 25%.\n\nFor example, when this value is set to 30%, the old ReplicaSet can be scaled down to 70% of desired Pods immediately when the rolling update starts. Once new Pods are ready, old ReplicaSet can be scaled down further, followed by scaling up the new ReplicaSet, ensuring that the total number of Pods available at all times during the update is at least 70% of the desired Pods.\n\n**Max Surge**",
+        "Deployments > Proportional scaling\n\nRollingUpdate Deployments support running multiple versions of an application at the same time. When you or an autoscaler scales a RollingUpdate Deployment that is in the middle of a rollout (either in progress or paused), the Deployment controller balances the additional replicas in the existing active ReplicaSets (ReplicaSets with Pods) in order to mitigate risk. This is called proportional scaling.\n\nFor example, you are running a Deployment with 10 replicas, maxSurge=3, and maxUnavailable=2.\n\n- Ensure that the 10 replicas in your Deployment are running.\n\n```shell\nkubectl get deploy\n```\n\nThe output is similar to this:\n\n`NAME DESIRED CURRENT UP-TO-DATE AVAILABLE AGE nginx-deployment 10 10 10 10 50s `\n\n- You update to a new image which happens to be unresolvable from inside the cluster.\n\n```shell\nkubectl set image deployment/nginx-deployment nginx=nginx:sometag\n```\n\nThe output is similar to this:\n\n`deployment.apps/nginx-deployment image updated `\n\n- The image update starts a new rollout with ReplicaSet nginx-deployment-1989198191, but it's blocked due to the `maxUnavailable` requirement that you mentioned above. Check out the rollout status:\n\n```shell\nkubectl get rs\n```",
+        "Deployments > Rolling Update Deployment\n\n...ReplicaSet can be scaled up further, ensuring that the total number of Pods running at any time during the update is at most 130% of desired Pods.\n\nHere are some Rolling Update Deployment examples that use the `maxUnavailable` and `maxSurge`:\n\n```yaml\napiVersion: apps/v1\nkind: Deployment\nmetadata:\n name: nginx-deployment\n labels:\n   app: nginx\nspec:\n replicas: 3\n selector:\n   matchLabels:\n     app: nginx\n template:\n   metadata:\n     labels:\n       app: nginx\n   spec:\n     containers:\n     - name: nginx\n       image: nginx:1.14.2\n       ports:\n       - containerPort: 80\n strategy:\n   type: RollingUpdate\n   rollingUpdate:\n     maxUnavailable: 1\n```\n\n```yaml\napiVersion: apps/v1\nkind: Deployment\nmetadata:\n name: nginx-deployment\n labels:\n   app: nginx\nspec:\n replicas: 3\n selector:\n   matchLabels:\n     app: nginx\n template:\n   metadata:\n     labels:\n       app: nginx\n   spec:\n     containers:\n     - name: nginx\n       image: nginx:1.14.2\n       ports:\n       - containerPort: 80\n strategy:\n   type: RollingUpdate\n   rollingUpdate:\n     maxSurge: 1\n```",
+        "Deployments > Scaling a Deployment\n\nYou can scale a Deployment by using the following command:\n\n```shell\nkubectl scale deployment/nginx-deployment --replicas=10\n```\n\nThe output is similar to this:\n\n```\ndeployment.apps/nginx-deployment scaled\n```\n\nAssuming horizontal Pod autoscaling is enabled in your cluster, you can set up an autoscaler for your Deployment and choose the minimum and maximum number of Pods you want to run based on the CPU utilization of your existing Pods.\n\n```shell\nkubectl autoscale deployment/nginx-deployment --min=10 --max=15 --cpu-percent=80%\n```\n\nThe output is similar to this:\n\n```\ndeployment.apps/nginx-deployment scaled\n```",
+        "Deployments > Rolling Back a Deployment\n\nThe output is similar to this:\n\n`NAME READY STATUS RESTARTS AGE nginx-deployment-1564180365-70iae 1/1 Running 0 25s nginx-deployment-1564180365-jbqqo 1/1 Running 0 25s nginx-deployment-1564180365-hysrc 1/1 Running 0 25s nginx-deployment-3066724191-08mng 0/1 ImagePullBackOff 0 6s `\n\nNote:The Deployment controller stops the bad rollout automatically, and stops scaling up the new ReplicaSet. This depends on the rollingUpdate parameters (`maxUnavailable` specifically) that you have specified. Kubernetes by default sets the value to 25%.\n- Get the description of the Deployment:\n\n```shell\nkubectl describe deployment\n```\n\nThe output is similar to this:"
+      ],
+      "retrieved_urls": [
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+      ],
+      "retrieved_sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "title": "Deployments",
+          "section": "Rolling Update Deployment",
+          "score": 0.8392
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "title": "Deployments",
+          "section": "Proportional scaling",
+          "score": 0.8527
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "title": "Deployments",
+          "section": "Rolling Update Deployment",
+          "score": 0.7956
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "title": "Deployments",
+          "section": "Scaling a Deployment",
+          "score": 0.8083
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "title": "Deployments",
+          "section": "Rolling Back a Deployment",
+          "score": 0.7733
+        }
+      ],
+      "top_score": 0.8527,
+      "retrieval_error": null,
+      "generated_answer": "You can scale a Deployment by using the following command [1]:\n\n```shell\nkubectl scale deployment/nginx-deployment --replicas=10\n```\n\n`.spec.strategy.rollingUpdate.maxUnavailable` specifies the maximum number of Pods that can be unavailable during the update process [2].",
+      "actual_refused": false,
+      "refusal_reason": null,
+      "answer_error": null,
+      "recall_at_k": 1.0,
+      "precision_at_k": 1.0,
+      "retrieval_hit": true,
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9147,
+        "context_precision": null,
+        "context_recall": 1.0,
+        "answer_correctness": 0.6682
+      },
+      "ragas_errors": {
+        "context_precision": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+      }
+    },
+    {
+      "id": "r06",
+      "topic": "Deployments",
+      "difficulty": "moderate",
+      "in_scope": true,
+      "expected_refused": false,
+      "question": "What is the purpose of the pod-template-hash label added by the Deployment controller?",
+      "ground_truth": "The Deployment controller adds the `pod-template-hash` label to every ReplicaSet it creates or adopts so that child ReplicaSets do not overlap. Its value is generated by hashing the ReplicaSet's PodTemplate and is applied to the selector, Pod template labels, and existing Pods. You should not change this label.",
+      "expected_source": [
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+      ],
+      "warnings": [],
+      "retrieved_contexts": [
+        "Deployments > Pod-template-hash label\n\n> **Caution:**\n>\n> Do not change this label.\n\nThe `pod-template-hash` label is added by the Deployment controller to every ReplicaSet that a Deployment creates or adopts.\n\nThis label ensures that child ReplicaSets of a Deployment do not overlap. It is generated by hashing the `PodTemplate` of the ReplicaSet and using the resulting hash as the label value that is added to the ReplicaSet selector, Pod template labels, and in any existing Pods that the ReplicaSet might have.",
+        "Deployments > Creating a Deployment\n\n...label on the ReplicaSet.\n6. To see the labels automatically generated for each Pod, run `kubectl get pods --show-labels`. The output is similar to:\n\n`NAME READY STATUS RESTARTS AGE LABELS nginx-deployment-75675f5897-7ci7o 1/1 Running 0 18s app=nginx,pod-template-hash=75675f5897 nginx-deployment-75675f5897-kzszj 1/1 Running 0 18s app=nginx,pod-template-hash=75675f5897 nginx-deployment-75675f5897-qqcnn 1/1 Running 0 18s app=nginx,pod-template-hash=75675f5897 `\n\nThe created ReplicaSet ensures that there are three `nginx` Pods.\n\n> **Note:**\n>\n> You must specify an appropriate selector and Pod template labels in a Deployment (in this case, `app: nginx`).\n>\n> Do not overlap labels or selectors with other controllers (including other Deployments and StatefulSets). Kubernetes doesn't stop you from overlapping, and if multiple controllers have overlapping selectors those controllers might conflict and behave unexpectedly.",
+        "Deployments > Selector\n\n`.spec.selector` is a required field that specifies a label selector for the Pods targeted by this Deployment.\n\n`.spec.selector` must match `.spec.template.metadata.labels`, or it will be rejected by the API.\n\nIn API version `apps/v1`, `.spec.selector` and `.metadata.labels` do not default to `.spec.template.metadata.labels` if not set. So they must be set explicitly. Also note that `.spec.selector` is immutable after creation of the Deployment in `apps/v1`.\n\nA Deployment may terminate Pods whose labels match the selector if their template is different from `.spec.template` or if the total number of such Pods exceeds `.spec.replicas`. It brings up new Pods with `.spec.template` if the number of Pods is less than the desired number.\n\n> **Note:**\n>\n> You should not create other Pods whose labels match this selector, either directly, by creating another Deployment, or by creating another controller such as a ReplicaSet or a ReplicationController. If you do so, the first Deployment thinks that it created these other Pods. Kubernetes does not stop you from doing this.",
+        "Deployments > Label selector updates\n\n- **Additions:** When you create a new Deployment with a narrower selector, the new Deployment **must** also have a suitable Pod template. If you have an existing manifest and you edit the manifest to narrow the selector, you need to edit the metadata of the Pod template inside that Deployment, adding the new labels to match, as otherwise the API server returns a validation error. This is a non-overlapping change: the new Deployment will not \"see\" the old Pods (which lack the new label), causing the old ReplicaSet to be **orphaned** and a brand-new ReplicaSet to be created.\n- **Value Updates:** Changing the existing value in a selector key (e.g., from `v1` to `v2`) results in the same behavior as additions (orphaning and recreation).\n- **Removals:** Removing an existing key from the Deployment selector does not require any changes in the Pod template labels. This is an overlapping change: the new, broader selector would match the old Pods. Existing ReplicaSets are not orphaned, and a new ReplicaSet is not created, but note that the removed label still exists in any existing Pods and ReplicaSets. You can clean that up by triggering a rollout for the Deployment.",
+        "Deployments > Checking Rollout History of a Deployment\n\nThe output is similar to this:\n\n`deployments \"nginx-deployment\" revision 2 Labels: app=nginx pod-template-hash=1159050644 Containers: nginx: Image: nginx:1.16.1 Port: 80/TCP QoS Tier: cpu: BestEffort memory: BestEffort Environment Variables: <none> No volumes. `"
+      ],
+      "retrieved_urls": [
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+      ],
+      "retrieved_sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "title": "Deployments",
+          "section": "Pod-template-hash label",
+          "score": 0.9117
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "title": "Deployments",
+          "section": "Creating a Deployment",
+          "score": 0.7508
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "title": "Deployments",
+          "section": "Selector",
+          "score": 0.7705
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "title": "Deployments",
+          "section": "Label selector updates",
+          "score": 0.7591
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "title": "Deployments",
+          "section": "Checking Rollout History of a Deployment",
+          "score": 0.7343
+        }
+      ],
+      "top_score": 0.9117,
+      "retrieval_error": null,
+      "generated_answer": "The `pod-template-hash` label ensures that child ReplicaSets of a Deployment do not overlap [1].",
+      "actual_refused": false,
+      "refusal_reason": null,
+      "answer_error": null,
+      "recall_at_k": 1.0,
+      "precision_at_k": 1.0,
+      "retrieval_hit": true,
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9447,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_correctness": 0.4393
+      },
+      "ragas_errors": {}
+    },
+    {
+      "id": "r07",
+      "topic": "Services",
+      "difficulty": "simple",
+      "in_scope": true,
+      "expected_refused": false,
+      "question": "What Service types are available in Kubernetes, and what is the default ClusterIP type?",
+      "ground_truth": "Kubernetes provides four Service types: `ClusterIP`, `NodePort`, `LoadBalancer`, and `ExternalName`. `ClusterIP` is the default type and exposes the Service on a cluster-internal IP so it is only reachable from within the cluster.",
+      "expected_source": [
+        "https://kubernetes.io/docs/concepts/services-networking/service/"
+      ],
+      "warnings": [],
+      "retrieved_contexts": [
+        "Service > type: ClusterIP\n\nThis default Service type assigns an IP address from a pool of IP addresses that your cluster has reserved for that purpose.\n\nSeveral of the other types for Service build on the `ClusterIP` type as a foundation.\n\nIf you define a Service that has the `.spec.clusterIP` set to `\"None\"` then Kubernetes does not assign an IP address. See headless Services for more information.",
+        "Service > Service type\n\nFor some parts of your application (for example, frontends) you may want to expose a Service onto an external IP address, one that's accessible from outside of your cluster.\n\nKubernetes Service types allow you to specify what kind of Service you want.\n\nThe available `type` values and their behaviors are:\n\n**`ClusterIP`**\n\nExposes the Service on a cluster-internal IP. Choosing this value makes the Service only reachable from within the cluster. This is the default that is used if you don't explicitly specify a `type` for a Service. You can expose the Service to the public internet using an Ingress or a Gateway.\n\n**`NodePort`**\n\nExposes the Service on each Node's IP at a static port (the `NodePort`). To make the node port available, Kubernetes sets up a cluster IP address, the same as if you had requested a Service of `type: ClusterIP`.\n\n**`LoadBalancer`**\n\nExposes the Service externally using an external load balancer. Kubernetes does not directly offer a load balancing component; you must provide one, or you can integrate your Kubernetes cluster with a cloud provider.\n\n**`ExternalName`**",
+        "Service > Defining a Service\n\nA Service is an object (the same way that a Pod or a ConfigMap is an object). You can create, view or modify Service definitions using the Kubernetes API. Usually you use a tool such as `kubectl` to make those API calls for you.\n\nFor example, suppose you have a set of Pods that each listen on TCP port 9376 and are labelled as `app.kubernetes.io/name=MyApp`. You can define a Service to publish that TCP listener:\n\n```yaml\napiVersion: v1\nkind: Service\nmetadata:\n  name: my-service\nspec:\n  selector:\n    app.kubernetes.io/name: MyApp\n  ports:\n    - protocol: TCP\n      port: 80\n      targetPort: 9376\n```\n\nApplying this manifest creates a new Service named \"my-service\" with the default ClusterIP service type. The Service targets TCP port 9376 on any Pod with the `app.kubernetes.io/name: MyApp` label.\n\nKubernetes assigns this Service an IP address (the cluster IP), that is used by the virtual IP address mechanism. For more details on that mechanism, read Virtual IPs and Service Proxies.\n\nThe controller for that Service continuously scans for Pods that match its selector, and then makes any necessary updates to the set of EndpointSlices for the Service.",
+        "Service > Headless Services\n\nSometimes you don't need load-balancing and a single Service IP. In this case, you can create what are termed headless Services, by explicitly specifying `\"None\"` for the cluster IP address (`.spec.clusterIP`).\n\nYou can use a headless Service to interface with other service discovery mechanisms, without being tied to Kubernetes' implementation.\n\nFor headless Services, a cluster IP is not allocated, kube-proxy does not handle these Services, and there is no load balancing or proxying done by the platform for them.\n\nA headless Service allows a client to connect to whichever Pod it prefers, directly. Services that are headless don't configure routes and packet forwarding using virtual IP addresses and proxies; instead, headless Services report the endpoint IP addresses of the individual pods via internal DNS records, served through the cluster's DNS service. To define a headless Service, you make a Service with `.spec.type` set to ClusterIP (which is also the default for `type`), and you additionally set `.spec.clusterIP` to None.\n\nThe string value None is a special case and is not the same as leaving the `.spec.clusterIP` field unset.",
+        "Service > Load balancers with mixed protocol types\n\nThis is a stable feature in Kubernetes, and has been since the 1.26 release. You can no longer toggle this feature (the associated feature gate has been removed).\n\nBy default, for LoadBalancer type of Services, when there is more than one port defined, all ports must have the same protocol, and the protocol must be one which is supported by the cloud provider.\n\nThe feature gate `MixedProtocolLBService` (enabled by default for the kube-apiserver as of v1.24) allows the use of different protocols for LoadBalancer type of Services, when there is more than one port defined.\n\n> **Note:**\n>\n> The set of protocols that can be used for load balanced Services is defined by your cloud provider; they may impose restrictions beyond what the Kubernetes API enforces."
+      ],
+      "retrieved_urls": [
+        "https://kubernetes.io/docs/concepts/services-networking/service/",
+        "https://kubernetes.io/docs/concepts/services-networking/service/",
+        "https://kubernetes.io/docs/concepts/services-networking/service/",
+        "https://kubernetes.io/docs/concepts/services-networking/service/",
+        "https://kubernetes.io/docs/concepts/services-networking/service/"
+      ],
+      "retrieved_sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+          "title": "Service",
+          "section": "type: ClusterIP",
+          "score": 0.8806
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+          "title": "Service",
+          "section": "Service type",
+          "score": 0.872
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+          "title": "Service",
+          "section": "Defining a Service",
+          "score": 0.8045
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+          "title": "Service",
+          "section": "Headless Services",
+          "score": 0.7957
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+          "title": "Service",
+          "section": "Load balancers with mixed protocol types",
+          "score": 0.7685
+        }
+      ],
+      "top_score": 0.8806,
+      "retrieval_error": null,
+      "generated_answer": "The available Service `type` values and their behaviors are:\n\n* **`ClusterIP`**: Exposes the Service on a cluster-internal IP, making it only reachable from within the cluster [1]. This is the default type used if you do not explicitly specify a `type` [1]. The default `ClusterIP` type assigns an IP address from a pool of IP addresses reserved by your cluster for that purpose [2]. You can expose the Service to the public internet using an Ingress or a Gateway [1].\n* **`NodePort`**: Exposes the Service on each Node's IP at a static port (`NodePort`), and sets up a cluster IP address the same as a `ClusterIP` Service [1].\n* **`LoadBalancer`**: Exposes the Service externally using an external load balancer provided by you or integrated via a cloud provider [1].\n* **`ExternalName`** [1]",
+      "actual_refused": false,
+      "refusal_reason": null,
+      "answer_error": null,
+      "recall_at_k": 1.0,
+      "precision_at_k": 1.0,
+      "retrieval_hit": true,
+      "ragas": {
+        "faithfulness": 1.0,
+        "answer_relevancy": null,
+        "context_precision": null,
+        "context_recall": null,
+        "answer_correctness": 0.6235
+      },
+      "ragas_errors": {
+        "answer_relevancy": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+        "context_precision": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+        "context_recall": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      }
+    },
+    {
+      "id": "r08",
+      "topic": "Services",
+      "difficulty": "moderate",
+      "in_scope": true,
+      "expected_refused": false,
+      "question": "What is a headless Service in Kubernetes, and how do you create one?",
+      "ground_truth": "A headless Service is created by explicitly setting `.spec.clusterIP` to `\"None\"`. No cluster IP is allocated, kube-proxy does not handle it, and there is no platform load balancing or proxying; instead, internal DNS records return the individual Pod endpoint IP addresses so clients can connect directly.",
+      "expected_source": [
+        "https://kubernetes.io/docs/concepts/services-networking/service/"
+      ],
+      "warnings": [],
+      "retrieved_contexts": [
+        "Service > Headless Services\n\nSometimes you don't need load-balancing and a single Service IP. In this case, you can create what are termed headless Services, by explicitly specifying `\"None\"` for the cluster IP address (`.spec.clusterIP`).\n\nYou can use a headless Service to interface with other service discovery mechanisms, without being tied to Kubernetes' implementation.\n\nFor headless Services, a cluster IP is not allocated, kube-proxy does not handle these Services, and there is no load balancing or proxying done by the platform for them.\n\nA headless Service allows a client to connect to whichever Pod it prefers, directly. Services that are headless don't configure routes and packet forwarding using virtual IP addresses and proxies; instead, headless Services report the endpoint IP addresses of the individual pods via internal DNS records, served through the cluster's DNS service. To define a headless Service, you make a Service with `.spec.type` set to ClusterIP (which is also the default for `type`), and you additionally set `.spec.clusterIP` to None.\n\nThe string value None is a special case and is not the same as leaving the `.spec.clusterIP` field unset.",
+        "Service > With selectors\n\nFor headless Services that define selectors, the endpoints controller creates EndpointSlices in the Kubernetes API, and modifies the DNS configuration to return A or AAAA records (IPv4 or IPv6 addresses) that point directly to the Pods backing the Service.",
+        "Service\n\nExpose an application running in your cluster behind a single outward-facing endpoint, even when the workload is split across multiple backends.\n\nIn Kubernetes, a Service is a method for exposing a network application that is running as one or more Pods in your cluster.\n\nA key aim of Services in Kubernetes is that you don't need to modify your existing application to use an unfamiliar service discovery mechanism. You can run code in Pods, whether this is a code designed for a cloud-native world, or an older app you've containerized. You use a Service to make that set of Pods available on the network so that clients can interact with it.\n\nIf you use a Deployment to run your app, that Deployment can create and destroy Pods dynamically. From one moment to the next, you don't know how many of those Pods are working and healthy; you might not even know what those healthy Pods are named. Kubernetes Pods are created and destroyed to match the desired state of your cluster. Pods are ephemeral resources (you should not expect that an individual Pod is reliable and durable).",
+        "Service > Defining a Service\n\nA Service is an object (the same way that a Pod or a ConfigMap is an object). You can create, view or modify Service definitions using the Kubernetes API. Usually you use a tool such as `kubectl` to make those API calls for you.\n\nFor example, suppose you have a set of Pods that each listen on TCP port 9376 and are labelled as `app.kubernetes.io/name=MyApp`. You can define a Service to publish that TCP listener:\n\n```yaml\napiVersion: v1\nkind: Service\nmetadata:\n  name: my-service\nspec:\n  selector:\n    app.kubernetes.io/name: MyApp\n  ports:\n    - protocol: TCP\n      port: 80\n      targetPort: 9376\n```\n\nApplying this manifest creates a new Service named \"my-service\" with the default ClusterIP service type. The Service targets TCP port 9376 on any Pod with the `app.kubernetes.io/name: MyApp` label.\n\nKubernetes assigns this Service an IP address (the cluster IP), that is used by the virtual IP address mechanism. For more details on that mechanism, read Virtual IPs and Service Proxies.\n\nThe controller for that Service continuously scans for Pods that match its selector, and then makes any necessary updates to the set of EndpointSlices for the Service.",
+        "Service > Service type\n\nFor some parts of your application (for example, frontends) you may want to expose a Service onto an external IP address, one that's accessible from outside of your cluster.\n\nKubernetes Service types allow you to specify what kind of Service you want.\n\nThe available `type` values and their behaviors are:\n\n**`ClusterIP`**\n\nExposes the Service on a cluster-internal IP. Choosing this value makes the Service only reachable from within the cluster. This is the default that is used if you don't explicitly specify a `type` for a Service. You can expose the Service to the public internet using an Ingress or a Gateway.\n\n**`NodePort`**\n\nExposes the Service on each Node's IP at a static port (the `NodePort`). To make the node port available, Kubernetes sets up a cluster IP address, the same as if you had requested a Service of `type: ClusterIP`.\n\n**`LoadBalancer`**\n\nExposes the Service externally using an external load balancer. Kubernetes does not directly offer a load balancing component; you must provide one, or you can integrate your Kubernetes cluster with a cloud provider.\n\n**`ExternalName`**"
+      ],
+      "retrieved_urls": [
+        "https://kubernetes.io/docs/concepts/services-networking/service/",
+        "https://kubernetes.io/docs/concepts/services-networking/service/",
+        "https://kubernetes.io/docs/concepts/services-networking/service/",
+        "https://kubernetes.io/docs/concepts/services-networking/service/",
+        "https://kubernetes.io/docs/concepts/services-networking/service/"
+      ],
+      "retrieved_sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+          "title": "Service",
+          "section": "Headless Services",
+          "score": 0.8625
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+          "title": "Service",
+          "section": "With selectors",
+          "score": 0.7381
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+          "title": "Service",
+          "section": "Service",
+          "score": 0.7516
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+          "title": "Service",
+          "section": "Defining a Service",
+          "score": 0.7224
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+          "title": "Service",
+          "section": "Service type",
+          "score": 0.6981
+        }
+      ],
+      "top_score": 0.8625,
+      "retrieval_error": null,
+      "generated_answer": "A headless Service is a Service that does not use load-balancing or a single Service IP [1]. For headless Services, a cluster IP is not allocated, kube-proxy does not handle them, and there is no load balancing or proxying done by the platform [1]. Instead, they report the endpoint IP addresses of individual pods via internal DNS records [1].\n\nTo define a headless Service, you make a Service with `.spec.type` set to `ClusterIP` (which is also the default for `type`), and you additionally set `.spec.clusterIP` to `\"None\"` [1].",
+      "actual_refused": false,
+      "refusal_reason": null,
+      "answer_error": null,
+      "recall_at_k": 1.0,
+      "precision_at_k": 1.0,
+      "retrieval_hit": true,
+      "ragas": {
+        "faithfulness": null,
+        "answer_relevancy": 0.8649,
+        "context_precision": null,
+        "context_recall": null,
+        "answer_correctness": null
+      },
+      "ragas_errors": {
+        "faithfulness": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+        "context_precision": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "context_recall": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "answer_correctness": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+      }
+    },
+    {
+      "id": "r09",
+      "topic": "ConfigMaps",
+      "difficulty": "simple",
+      "in_scope": true,
+      "expected_refused": false,
+      "question": "What is a ConfigMap in Kubernetes, and does it provide encryption for confidential data?",
+      "ground_truth": "A ConfigMap is an API object used to store non-confidential data in key-value pairs that Pods can consume as environment variables, command-line arguments, or files in a volume. ConfigMaps do not provide secrecy or encryption; for confidential data, use a Secret instead.",
+      "expected_source": [
+        "https://kubernetes.io/docs/concepts/configuration/configmap/"
+      ],
+      "warnings": [],
+      "retrieved_contexts": [
+        "ConfigMaps\n\nA ConfigMap is an API object used to store non-confidential data in key-value pairs. Pods can consume ConfigMaps as environment variables, command-line arguments, or as configuration files in a volume.\n\nA ConfigMap allows you to decouple environment-specific configuration from your container images, so that your applications are easily portable.\n\n> **Caution:**\n>\n> ConfigMap does not provide secrecy or encryption. If the data you want to store are confidential, use a Secret rather than a ConfigMap, or use additional (third party) tools to keep your data private.",
+        "Secrets\n\nSecrets are similar to ConfigMaps but are specifically intended to hold confidential data.\n\n> **Caution:**\n>\n> Kubernetes Secrets are, by default, stored unencrypted in the API server's underlying data store (etcd). Anyone with API access can retrieve or modify a Secret, and so can anyone with access to etcd. Additionally, anyone who is authorized to create a Pod in a namespace can use that access to read any Secret in that namespace; this includes indirect access such as the ability to create a Deployment.\n>\n> In order to safely use Secrets, take at least the following steps:\n>\n> 1. Enable Encryption at Rest for Secrets.\n> 2. Enable or configure RBAC rules with least-privilege access to Secrets.\n> 3. Restrict Secret access to specific containers.\n> 4. Consider using external Secret store providers.\n>\n> For more guidelines to manage and improve the security of your Secrets, refer to Good practices for Kubernetes Secrets.\n\nSee Information security for Secrets for more details.",
+        "ConfigMaps > ConfigMap object\n\nA ConfigMap is an API object that lets you store configuration for other objects to use. Unlike most Kubernetes objects that have a `spec`, a ConfigMap has `data` and `binaryData` fields. These fields accept key-value pairs as their values. Both the `data` field and the `binaryData` are optional. The `data` field is designed to contain UTF-8 strings while the `binaryData` field is designed to contain binary data as base64-encoded strings.\n\nThe name of a ConfigMap must be a valid DNS subdomain name.\n\nEach key under the `data` or the `binaryData` field must consist of alphanumeric characters, `-`, `_` or `.`. The keys stored in `data` must not overlap with the keys in the `binaryData` field.\n\nStarting from v1.19, you can add an `immutable` field to a ConfigMap definition to create an immutable ConfigMap.",
+        "ConfigMaps > ConfigMaps and Pods\n\n...Add a file in read-only volume, for the application to read\n4. Write code to run inside the Pod that uses the Kubernetes API to read a ConfigMap\n\nThese different methods lend themselves to different ways of modeling the data being consumed. For the first three methods, the kubelet uses the data from the ConfigMap when it launches container(s) for a Pod.\n\nThe fourth method means you have to write code to read the ConfigMap and its data. However, because you're using the Kubernetes API directly, your application can subscribe to get updates whenever the ConfigMap changes, and react when that happens. By accessing the Kubernetes API directly, this technique also lets you access a ConfigMap in a different namespace.",
+        "ConfigMaps > Motivation\n\nUse a ConfigMap for setting configuration data separately from application code.\n\nFor example, imagine that you are developing an application that you can run on your own computer (for development) and in the cloud (to handle real traffic). You write the code to look in an environment variable named `DATABASE_HOST`. Locally, you set that variable to `localhost`. In the cloud, you set it to refer to a Kubernetes Service that exposes the database component to your cluster. This lets you fetch a container image running in the cloud and debug the exact same code locally if needed.\n\n> **Note:**\n>\n> A ConfigMap is not designed to hold large chunks of data. The data stored in a ConfigMap cannot exceed 1 MiB. If you need to store settings that are larger than this limit, you may want to consider mounting a volume or use a separate database or file service."
+      ],
+      "retrieved_urls": [
+        "https://kubernetes.io/docs/concepts/configuration/configmap/",
+        "https://kubernetes.io/docs/concepts/configuration/secret/",
+        "https://kubernetes.io/docs/concepts/configuration/configmap/",
+        "https://kubernetes.io/docs/concepts/configuration/configmap/",
+        "https://kubernetes.io/docs/concepts/configuration/configmap/"
+      ],
+      "retrieved_sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/configmap/",
+          "title": "ConfigMaps",
+          "section": "ConfigMaps",
+          "score": 0.8576
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/secret/",
+          "title": "Secrets",
+          "section": "Secrets",
+          "score": 0.7875
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/configmap/",
+          "title": "ConfigMaps",
+          "section": "ConfigMap object",
+          "score": 0.8785
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/configmap/",
+          "title": "ConfigMaps",
+          "section": "ConfigMaps and Pods",
+          "score": 0.7856
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/configmap/",
+          "title": "ConfigMaps",
+          "section": "Motivation",
+          "score": 0.8179
+        }
+      ],
+      "top_score": 0.8785,
+      "retrieval_error": null,
+      "generated_answer": "A ConfigMap is an API object used to store non-confidential data in key-value pairs (stored in `data` and `binaryData` fields) [1][2]. It allows you to decouple environment-specific configuration from your container images so that applications are easily portable [2]. \n\nNo, a ConfigMap does not provide secrecy or encryption [2].",
+      "actual_refused": false,
+      "refusal_reason": null,
+      "answer_error": null,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.8,
+      "retrieval_hit": true,
+      "ragas": {
+        "faithfulness": null,
+        "answer_relevancy": null,
+        "context_precision": null,
+        "context_recall": null,
+        "answer_correctness": null
+      },
+      "ragas_errors": {
+        "faithfulness": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "answer_relevancy": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "context_precision": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "context_recall": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "answer_correctness": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+      }
+    },
+    {
+      "id": "r10",
+      "topic": "ConfigMaps",
+      "difficulty": "moderate",
+      "in_scope": true,
+      "expected_refused": false,
+      "question": "When a ConfigMap is updated, are mounted volumes and environment variables updated automatically?",
+      "ground_truth": "When a ConfigMap mounted in a volume is updated, projected keys are eventually updated after the kubelet sync period and cache propagation delay, except when mounted using `subPath`. ConfigMaps consumed as environment variables are not updated automatically and require a Pod restart.",
+      "expected_source": [
+        "https://kubernetes.io/docs/concepts/configuration/configmap/"
+      ],
+      "warnings": [],
+      "retrieved_contexts": [
+        "ConfigMaps > Mounted ConfigMaps are updated automatically\n\nWhen a ConfigMap currently consumed in a volume is updated, projected keys are eventually updated as well. The kubelet checks whether the mounted ConfigMap is fresh on every periodic sync. However, the kubelet uses its local cache for getting the current value of the ConfigMap. The type of the cache is configurable using the `configMapAndSecretChangeDetectionStrategy` field in the KubeletConfiguration struct. A ConfigMap can be either propagated by watch (default), ttl-based, or by redirecting all requests directly to the API server. As a result, the total delay from the moment when the ConfigMap is updated to the moment when new keys are projected to the Pod can be as long as the kubelet sync period + cache propagation delay, where the cache propagation delay depends on the chosen cache type (it equals to watch propagation delay, ttl of cache, or zero correspondingly).\n\nConfigMaps consumed as environment variables are not updated automatically and require a pod restart.\n\n> **Note:**\n>\n> A container using a ConfigMap as a subPath volume mount will not receive ConfigMap updates.",
+        "ConfigMaps > Using Configmaps as environment variables\n\nTo use a Configmap in an environment variable in a Pod:\n\n1. For each container in your Pod specification, add an environment variable for each Configmap key that you want to use to the `env[].valueFrom.configMapKeyRef` field.\n2. Modify your image and/or command line so that the program looks for values in the specified environment variables.\n\nThis is an example of defining a ConfigMap as a pod environment variable:\n\nThe following ConfigMap (myconfigmap.yaml) stores two properties: username and access_level:\n\n```yaml\napiVersion: v1\nkind: ConfigMap\nmetadata:\n  name: myconfigmap\ndata:\n  username: k8s-admin\n  access_level: \"1\"\n```\n\nThe following command will create the ConfigMap object:\n\n```shell\nkubectl apply -f myconfigmap.yaml\n```\n\nThe following Pod consumes the content of the ConfigMap as environment variables:\n\n```yaml\napiVersion: v1\nkind: Pod\nmetadata:\n  name: env-configmap\nspec:\n  containers:\n    - name: app\n      command: [\"/bin/sh\", \"-c\", \"printenv\"]\n      image: busybox:latest\n      envFrom:\n        - configMapRef:\n            name: myconfigmap\n```",
+        "ConfigMaps > Using Configmaps as environment variables\n\nThe `envFrom` field instructs Kubernetes to create environment variables from the sources nested within it. The inner `configMapRef` refers to a ConfigMap by its name and selects all its key-value pairs. Add the Pod to your cluster, then retrieve its logs to see the output from the printenv command. This should confirm that the two key-value pairs from the ConfigMap have been set as environment variables:\n\n```shell\nkubectl apply -f env-configmap.yaml\n```\n\n```shell\nkubectl logs pod/env-configmap\n```\n\nThe output is similar to this:\n\n```console\n...\nusername: \"k8s-admin\"\naccess_level: \"1\"\n...\n```",
+        "ConfigMaps > Using ConfigMaps\n\nConfigMaps can be mounted as data volumes. ConfigMaps can also be used by other parts of the system, without being directly exposed to the Pod. For example, ConfigMaps can hold data that other parts of the system should use for configuration.\n\nThe most common way to use ConfigMaps is to configure settings for containers running in a Pod in the same namespace. You can also use a ConfigMap separately.\n\nFor example, you might encounter addons or operators that adjust their behavior based on a ConfigMap.",
+        "ConfigMaps\n\nA ConfigMap is an API object used to store non-confidential data in key-value pairs. Pods can consume ConfigMaps as environment variables, command-line arguments, or as configuration files in a volume.\n\nA ConfigMap allows you to decouple environment-specific configuration from your container images, so that your applications are easily portable.\n\n> **Caution:**\n>\n> ConfigMap does not provide secrecy or encryption. If the data you want to store are confidential, use a Secret rather than a ConfigMap, or use additional (third party) tools to keep your data private."
+      ],
+      "retrieved_urls": [
+        "https://kubernetes.io/docs/concepts/configuration/configmap/",
+        "https://kubernetes.io/docs/concepts/configuration/configmap/",
+        "https://kubernetes.io/docs/concepts/configuration/configmap/",
+        "https://kubernetes.io/docs/concepts/configuration/configmap/",
+        "https://kubernetes.io/docs/concepts/configuration/configmap/"
+      ],
+      "retrieved_sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/configmap/",
+          "title": "ConfigMaps",
+          "section": "Mounted ConfigMaps are updated automatically",
+          "score": 0.8114
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/configmap/",
+          "title": "ConfigMaps",
+          "section": "Using Configmaps as environment variables",
+          "score": 0.7899
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/configmap/",
+          "title": "ConfigMaps",
+          "section": "Using Configmaps as environment variables",
+          "score": 0.7671
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/configmap/",
+          "title": "ConfigMaps",
+          "section": "Using ConfigMaps",
+          "score": 0.7837
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/configmap/",
+          "title": "ConfigMaps",
+          "section": "ConfigMaps",
+          "score": 0.8052
+        }
+      ],
+      "top_score": 0.8114,
+      "retrieval_error": null,
+      "generated_answer": "Mounted ConfigMaps (consumed in a volume) are updated eventually, although containers using a ConfigMap as a `subPath` volume mount will not receive updates [1]. \n\nConfigMaps consumed as environment variables are not updated automatically and require a pod restart [1].",
+      "actual_refused": false,
+      "refusal_reason": null,
+      "answer_error": null,
+      "recall_at_k": 1.0,
+      "precision_at_k": 1.0,
+      "retrieval_hit": true,
+      "ragas": {
+        "faithfulness": null,
+        "answer_relevancy": null,
+        "context_precision": null,
+        "context_recall": null,
+        "answer_correctness": null
+      },
+      "ragas_errors": {
+        "faithfulness": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "answer_relevancy": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "context_precision": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "context_recall": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "answer_correctness": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+      }
+    },
+    {
+      "id": "r11",
+      "topic": "Secrets",
+      "difficulty": "simple",
+      "in_scope": true,
+      "expected_refused": false,
+      "question": "Are Kubernetes Secrets encrypted by default in etcd, and what is the size limit of an individual Secret?",
+      "ground_truth": "By default, Kubernetes Secrets are stored unencrypted in etcd. Individual Secrets are limited to 1MiB in size to prevent large Secrets from exhausting API server and kubelet memory.",
+      "expected_source": [
+        "https://kubernetes.io/docs/concepts/configuration/secret/"
+      ],
+      "warnings": [],
+      "retrieved_contexts": [
+        "Secrets\n\nSecrets are similar to ConfigMaps but are specifically intended to hold confidential data.\n\n> **Caution:**\n>\n> Kubernetes Secrets are, by default, stored unencrypted in the API server's underlying data store (etcd). Anyone with API access can retrieve or modify a Secret, and so can anyone with access to etcd. Additionally, anyone who is authorized to create a Pod in a namespace can use that access to read any Secret in that namespace; this includes indirect access such as the ability to create a Deployment.\n>\n> In order to safely use Secrets, take at least the following steps:\n>\n> 1. Enable Encryption at Rest for Secrets.\n> 2. Enable or configure RBAC rules with least-privilege access to Secrets.\n> 3. Restrict Secret access to specific containers.\n> 4. Consider using external Secret store providers.\n>\n> For more guidelines to manage and improve the security of your Secrets, refer to Good practices for Kubernetes Secrets.\n\nSee Information security for Secrets for more details.",
+        "Secrets > Size limit\n\nIndividual Secrets are limited to 1MiB in size. This is to discourage creation of very large Secrets that could exhaust the API server and kubelet memory. However, creation of many smaller Secrets could also exhaust memory. You can use a resource quota to limit the number of Secrets (or other resources) in a namespace.",
+        "Secrets > Information security for Secrets\n\nAlthough ConfigMap and Secret work similarly, Kubernetes applies some additional protection for Secret objects.\n\nSecrets often hold values that span a spectrum of importance, many of which can cause escalations within Kubernetes (e.g. service account tokens) and to external systems. Even if an individual app can reason about the power of the Secrets it expects to interact with, other apps within the same namespace can render those assumptions invalid.\n\nAuthorization configuration affects how Secret data can be accessed within a namespace. For example, granting **list** or **watch** permissions on Secrets allows a subject to read all Secret data in that namespace, not only the Secrets explicitly referenced by its Pods. Restrict access to the minimum set of permissions required for a workload to function, and avoid granting broad roles such as `cluster-admin` unless required for administrative purposes.\n\nAlso see the Authorization documentation.",
+        "Secrets > Information security for Secrets\n\nAlso see the Authorization documentation.\n\nA Secret is only sent to a node if a Pod on that node requires it. For mounting Secrets into Pods, the kubelet stores a copy of the data into a `tmpfs` so that the confidential data is not written to durable storage. Once the Pod that depends on the Secret is deleted, the kubelet deletes its local copy of the confidential data from the Secret.\n\nThere may be several containers in a Pod. By default, containers you define only have access to the default ServiceAccount and its related Secret. You must explicitly define environment variables or map a volume into a container in order to provide access to any other Secret.\n\nThere may be Secrets for several Pods on the same node. However, only the Secrets that a Pod requests are potentially visible within its containers. Therefore, one Pod does not have access to the Secrets of another Pod.",
+        "Secrets\n\nA Secret is an object that contains a small amount of sensitive data such as a password, a token, or a key. Such information might otherwise be put in a Pod specification or in a container image. Using a Secret means that you don't need to include confidential data in your application code.\n\nBecause Secrets can be created independently of the Pods that use them, there is less risk of the Secret (and its data) being exposed during the workflow of creating, viewing, and editing Pods. Kubernetes, and applications that run in your cluster, can also take additional precautions with Secrets, such as avoiding writing sensitive data to nonvolatile storage.\n\nSecrets are similar to ConfigMaps but are specifically intended to hold confidential data."
+      ],
+      "retrieved_urls": [
+        "https://kubernetes.io/docs/concepts/configuration/secret/",
+        "https://kubernetes.io/docs/concepts/configuration/secret/",
+        "https://kubernetes.io/docs/concepts/configuration/secret/",
+        "https://kubernetes.io/docs/concepts/configuration/secret/",
+        "https://kubernetes.io/docs/concepts/configuration/secret/"
+      ],
+      "retrieved_sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/secret/",
+          "title": "Secrets",
+          "section": "Secrets",
+          "score": 0.8138
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/secret/",
+          "title": "Secrets",
+          "section": "Size limit",
+          "score": 0.7859
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/secret/",
+          "title": "Secrets",
+          "section": "Information security for Secrets",
+          "score": 0.7472
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/secret/",
+          "title": "Secrets",
+          "section": "Information security for Secrets",
+          "score": 0.7463
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/secret/",
+          "title": "Secrets",
+          "section": "Secrets",
+          "score": 0.7415
+        }
+      ],
+      "top_score": 0.8138,
+      "retrieval_error": null,
+      "generated_answer": "By default, Kubernetes Secrets are stored unencrypted in the API server's underlying data store (etcd) [1]. \n\nIndividual Secrets are limited to 1MiB in size [2].",
+      "actual_refused": false,
+      "refusal_reason": null,
+      "answer_error": null,
+      "recall_at_k": 1.0,
+      "precision_at_k": 1.0,
+      "retrieval_hit": true,
+      "ragas": {
+        "faithfulness": null,
+        "answer_relevancy": null,
+        "context_precision": null,
+        "context_recall": null,
+        "answer_correctness": null
+      },
+      "ragas_errors": {
+        "faithfulness": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "answer_relevancy": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "context_precision": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "context_recall": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "answer_correctness": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+      }
+    },
+    {
+      "id": "r12",
+      "topic": "Secrets",
+      "difficulty": "moderate",
+      "in_scope": true,
+      "expected_refused": false,
+      "question": "What is the kubernetes.io/tls Secret type used for, and which keys must it contain?",
+      "ground_truth": "The `kubernetes.io/tls` Secret type stores a certificate and its associated private key for TLS, commonly used to configure encryption in transit for an Ingress. It must include the `tls.key` and `tls.crt` keys in the `data` (base64 encoded) or `stringData` field.",
+      "expected_source": [
+        "https://kubernetes.io/docs/concepts/configuration/secret/"
+      ],
+      "warnings": [],
+      "retrieved_contexts": [
+        "Secrets > TLS Secrets\n\nThe TLS Secret type is provided only for convenience. You can create an `Opaque` type for credentials used for TLS authentication. However, using the defined and public Secret type (`kubernetes.io/tls`) helps ensure the consistency of Secret format in your project. The API server verifies if the required keys are set for a Secret of this type.\n\nTo create a TLS Secret using `kubectl`, use the `tls` subcommand:\n\n```shell\nkubectl create secret tls my-tls-secret \\\n  --cert=path/to/cert/file \\\n  --key=path/to/key/file\n```\n\nThe public/private key pair must exist before hand. The public key certificate for `--cert` must be .PEM encoded and must match the given private key for `--key`.",
+        "Secrets > TLS Secrets\n\nThe `kubernetes.io/tls` Secret type is for storing a certificate and its associated key that are typically used for TLS.\n\nOne common use for TLS Secrets is to configure encryption in transit for an Ingress, but you can also use it with other resources or directly in your workload. When using this type of Secret, the `tls.key` and the `tls.crt` key must be provided in the `data` (or `stringData`) field of the Secret configuration, although the API server doesn't actually validate the values for each key.\n\nAs an alternative to using `stringData`, you can use the `data` field to provide the base64 encoded certificate and private key. For details, see Constraints on Secret names and data.\n\nThe following YAML contains an example config for a TLS Secret:\n\n```yaml\napiVersion: v1\nkind: Secret\nmetadata:\n  name: secret-tls\ntype: kubernetes.io/tls\ndata:\n  # values are base64 encoded, which obscures them but does NOT provide\n  # any useful level of confidentiality\n  # Replace the following values with your own base64-encoded certificate and key.\n  tls.crt: \"REPLACE_WITH_BASE64_CERT\" \n  tls.key: \"REPLACE_WITH_BASE64_KEY\"\n```",
+        "Secrets > Basic authentication Secret\n\nThe `kubernetes.io/basic-auth` type is provided for storing credentials needed for basic authentication. When using this Secret type, the `data` field of the Secret must contain one of the following two keys:\n\n- `username`: the user name for authentication\n- `password`: the password or token for authentication\n\nBoth values for the above two keys are base64 encoded strings. You can alternatively provide the clear text content using the `stringData` field in the Secret manifest.\n\nThe following manifest is an example of a basic authentication Secret:\n\n```yaml\napiVersion: v1\nkind: Secret\nmetadata:\n  name: secret-basic-auth\ntype: kubernetes.io/basic-auth\nstringData:\n  username: admin # required field for kubernetes.io/basic-auth\n  password: t0p-Secret # required field for kubernetes.io/basic-auth\n```\n\n> **Note:**\n>\n> The `stringData` field for a Secret does not work well with server-side apply.",
+        "Secrets > Types of Secret\n\nWhen creating a Secret, you can specify its type using the `type` field of the Secret resource, or certain equivalent `kubectl` command line flags (if available). The Secret type is used to facilitate programmatic handling of the Secret data.\n\nKubernetes provides several built-in types for some common usage scenarios. These types vary in terms of the validations performed and the constraints Kubernetes imposes on them.\n\n| Built-in Type | Usage |\n| --- | --- |\n| `Opaque` | arbitrary user-defined data |\n| `kubernetes.io/service-account-token` | ServiceAccount token |\n| `kubernetes.io/dockercfg` | serialized `~/.dockercfg` file |\n| `kubernetes.io/dockerconfigjson` | serialized `~/.docker/config.json` file |\n| `kubernetes.io/basic-auth` | credentials for basic authentication |\n| `kubernetes.io/ssh-auth` | credentials for SSH authentication |\n| `kubernetes.io/tls` | data for a TLS client or server |\n| `bootstrap.kubernetes.io/token` | bootstrap token data |\n\nYou can define and use your own Secret type by assigning a non-empty string as the `type` value for a Secret object (an empty string is treated as an `Opaque` type).",
+        "Secrets > SSH authentication Secrets\n\nThe builtin type `kubernetes.io/ssh-auth` is provided for storing data used in SSH authentication. When using this Secret type, you will have to specify a `ssh-privatekey` key-value pair in the `data` (or `stringData`) field as the SSH credential to use.\n\nThe following manifest is an example of a Secret used for SSH public/private key authentication:\n\n```yaml\napiVersion: v1\nkind: Secret\nmetadata:\n  name: secret-ssh-auth\ntype: kubernetes.io/ssh-auth\ndata:\n  # the data is abbreviated in this example\n  ssh-privatekey: |\n    UG91cmluZzYlRW1vdGljb24lU2N1YmE=\n```\n\nThe SSH authentication Secret type is provided only for convenience. You can create an `Opaque` type for credentials used for SSH authentication. However, using the defined and public Secret type (`kubernetes.io/ssh-auth`) helps other people to understand the purpose of your Secret, and sets a convention for what key names to expect. The Kubernetes API verifies that the required keys are set for a Secret of this type."
+      ],
+      "retrieved_urls": [
+        "https://kubernetes.io/docs/concepts/configuration/secret/",
+        "https://kubernetes.io/docs/concepts/configuration/secret/",
+        "https://kubernetes.io/docs/concepts/configuration/secret/",
+        "https://kubernetes.io/docs/concepts/configuration/secret/",
+        "https://kubernetes.io/docs/concepts/configuration/secret/"
+      ],
+      "retrieved_sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/secret/",
+          "title": "Secrets",
+          "section": "TLS Secrets",
+          "score": 0.8831
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/secret/",
+          "title": "Secrets",
+          "section": "TLS Secrets",
+          "score": 0.9152
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/secret/",
+          "title": "Secrets",
+          "section": "Basic authentication Secret",
+          "score": 0.8187
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/secret/",
+          "title": "Secrets",
+          "section": "Types of Secret",
+          "score": 0.8586
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/secret/",
+          "title": "Secrets",
+          "section": "SSH authentication Secrets",
+          "score": 0.8478
+        }
+      ],
+      "top_score": 0.9152,
+      "retrieval_error": null,
+      "generated_answer": "The `kubernetes.io/tls` Secret type is for storing a certificate and its associated key that are typically used for TLS [1]. When using this type of Secret, the `tls.key` and the `tls.crt` key must be provided in the `data` (or `stringData`) field of the Secret configuration [1].",
+      "actual_refused": false,
+      "refusal_reason": null,
+      "answer_error": null,
+      "recall_at_k": 1.0,
+      "precision_at_k": 1.0,
+      "retrieval_hit": true,
+      "ragas": {
+        "faithfulness": null,
+        "answer_relevancy": null,
+        "context_precision": null,
+        "context_recall": 1.0,
+        "answer_correctness": 0.7405
+      },
+      "ragas_errors": {
+        "faithfulness": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "answer_relevancy": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "context_precision": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+      }
+    },
+    {
+      "id": "r13",
+      "topic": "Liveness Probes",
+      "difficulty": "moderate",
+      "in_scope": true,
+      "expected_refused": false,
+      "question": "What happens when a container fails its liveness probe, and how do you configure an HTTP liveness probe?",
+      "ground_truth": "If a container fails its liveness probe more times than the configured tolerance, the kubelet kills and restarts the container (subject to its restart policy), which helps recover from deadlocks. You configure an HTTP liveness probe using `livenessProbe.httpGet` with fields like `path` (e.g. `/healthz`), `port` (e.g. `8080`), optional `httpHeaders`, `initialDelaySeconds`, and `periodSeconds`.",
+      "expected_source": [
+        "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+        "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes/"
+      ],
+      "warnings": [],
+      "retrieved_contexts": [
+        "Liveness, Readiness, and Startup Probes > When should you use a liveness probe?\n\nIf the process in your container is able to crash on its own whenever it encounters an issue or becomes unhealthy, you do not necessarily need a liveness probe; the kubelet will automatically perform the correct action in accordance with the Pod's `restartPolicy`.\n\nIf you'd like your container to be killed and restarted if a probe fails, then specify a liveness probe, and specify a `restartPolicy` of `Always` or `OnFailure`.\n\nA common pattern for liveness probes is to use the same low-cost HTTP endpoint as for readiness probes, but with a higher `failureThreshold`. This ensures that the pod is observed as not-ready for some period of time before it is hard killed.",
+        "Liveness, Readiness, and Startup Probes > Liveness probe\n\nLiveness probes determine when to restart a container. For example, liveness probes could catch a deadlock, where an application is running, but unable to make progress. Restarting a container in such a state can help to make the application more available despite bugs.\n\nIf a container fails its liveness probe more times than the configured tolerance, the kubelet restarts that container. Liveness probes do not wait for readiness probes to succeed. If you want to wait before executing a liveness probe, you can either define `initialDelaySeconds` or use a startup probe.",
+        "Configure Liveness, Readiness and Startup Probes > Define a liveness HTTP request\n\nAnother kind of liveness probe uses an HTTP GET request. Here is the configuration file for a Pod that runs a container based on the `registry.k8s.io/e2e-test-images/agnhost` image.\n\n```yaml\napiVersion: v1\nkind: Pod\nmetadata:\n  labels:\n    test: liveness\n  name: liveness-http\nspec:\n  containers:\n  - name: liveness\n    image: registry.k8s.io/e2e-test-images/agnhost:2.40\n    args:\n    - liveness\n    livenessProbe:\n      httpGet:\n        path: /healthz\n        port: 8080\n        httpHeaders:\n        - name: Custom-Header\n          value: Awesome\n      initialDelaySeconds: 3\n      periodSeconds: 3\n```",
+        "Configure Liveness, Readiness and Startup Probes > Define a liveness HTTP request\n\nIn the configuration file, you can see that the Pod has a single container. The `periodSeconds` field specifies that the kubelet should perform a liveness probe every 3 seconds. The `initialDelaySeconds` field tells the kubelet that it should wait 3 seconds before performing the first probe. To perform a probe, the kubelet sends an HTTP GET request to the server that is running in the container and listening on port 8080. If the handler for the server's `/healthz` path returns a success code, the kubelet considers the container to be alive and healthy. If the handler returns a failure code, the kubelet kills the container and restarts it.\n\nAny code greater than or equal to 200 and less than 400 indicates success. Any other code indicates failure.\n\nYou can see the source code for the server in server.go.",
+        "Configure Liveness, Readiness and Startup Probes > Protect slow starting containers with startup probes\n\nSometimes, you have to deal with applications that require additional startup time on their first initialization. In such cases, it can be tricky to set up liveness probe parameters without compromising the fast response to deadlocks that motivated such a probe. The solution is to set up a startup probe with the same command, HTTP or TCP check, with a `failureThreshold * periodSeconds` long enough to cover the worst case startup time.\n\nSo, the previous example would become:\n\n```yaml\nports:\n- name: liveness-port\n  containerPort: 8080\n\nlivenessProbe:\n  httpGet:\n    path: /healthz\n    port: liveness-port\n  failureThreshold: 1\n  periodSeconds: 10\n\nstartupProbe:\n  httpGet:\n    path: /healthz\n    port: liveness-port\n  failureThreshold: 30\n  periodSeconds: 10\n```\n\nThanks to the startup probe, the application will have a maximum of 5 minutes (30 * 10 = 300s) to finish its startup. Once the startup probe has succeeded once, the liveness probe takes over to provide a fast response to container deadlocks. If the startup probe never succeeds, the container is killed after 300s and subject to the pod's `restartPolicy`."
+      ],
+      "retrieved_urls": [
+        "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+        "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+        "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes/",
+        "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes/",
+        "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes/"
+      ],
+      "retrieved_sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+          "title": "Liveness, Readiness, and Startup Probes",
+          "section": "When should you use a liveness probe?",
+          "score": 0.8228
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+          "title": "Liveness, Readiness, and Startup Probes",
+          "section": "Liveness probe",
+          "score": 0.8231
+        },
+        {
+          "url": "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes/",
+          "title": "Configure Liveness, Readiness and Startup Probes",
+          "section": "Define a liveness HTTP request",
+          "score": 0.8221
+        },
+        {
+          "url": "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes/",
+          "title": "Configure Liveness, Readiness and Startup Probes",
+          "section": "Define a liveness HTTP request",
+          "score": 0.8051
+        },
+        {
+          "url": "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes/",
+          "title": "Configure Liveness, Readiness and Startup Probes",
+          "section": "Protect slow starting containers with startup probes",
+          "score": 0.8076
+        }
+      ],
+      "top_score": 0.8231,
+      "retrieval_error": null,
+      "generated_answer": "When a container fails its liveness probe more times than the configured tolerance (or returns a failure code), the kubelet kills the container and restarts it [1][2]. \n\nYou can configure an HTTP liveness probe by defining an `httpGet` block within the `livenessProbe` configuration, specifying the path, port, and optional headers or delay/period settings [2]:\n\n```yaml\napiVersion: v1\nkind: Pod\nmetadata:\n  labels:\n    test: liveness\n  name: liveness-http\nspec:\n  containers:\n  - name: liveness\n    image: registry.k8s.io/e2e-test-images/agnhost:2.40\n    args:\n    - liveness\n    livenessProbe:\n      httpGet:\n        path: /healthz\n        port: 8080\n        httpHeaders:\n        - name: Custom-Header\n          value: Awesome\n      initialDelaySeconds: 3\n      periodSeconds: 3\n```",
+      "actual_refused": false,
+      "refusal_reason": null,
+      "answer_error": null,
+      "recall_at_k": 1.0,
+      "precision_at_k": 1.0,
+      "retrieval_hit": true,
+      "ragas": {
+        "faithfulness": null,
+        "answer_relevancy": 0.9993,
+        "context_precision": null,
+        "context_recall": 1.0,
+        "answer_correctness": null
+      },
+      "ragas_errors": {
+        "faithfulness": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+        "context_precision": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+        "answer_correctness": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y"
+      }
+    },
+    {
+      "id": "r14",
+      "topic": "Readiness Probes",
+      "difficulty": "simple",
+      "in_scope": true,
+      "expected_refused": false,
+      "question": "What does a readiness probe check, and what happens when a Pod fails its readiness probe?",
+      "ground_truth": "A readiness probe determines when a container is ready to accept traffic. When it fails, the kubelet marks the container as not ready and the EndpointSlice controller removes the Pod's IP address from the EndpointSlices of matching Services so it stops receiving traffic, without killing the container.",
+      "expected_source": [
+        "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+        "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes/"
+      ],
+      "warnings": [],
+      "retrieved_contexts": [
+        "Liveness, Readiness, and Startup Probes > When should you use a readiness probe?\n\nTo start sending traffic to a Pod only when a probe succeeds, specify a readiness probe. The readiness probe might be the same as the liveness probe, but the existence of the readiness probe in the spec means that the Pod will start without receiving any traffic and only start receiving traffic after the probe starts succeeding.\n\nYou can also use a readiness probe to let a container take itself down for maintenance, by checking an endpoint specific to readiness that is different from the liveness probe.\n\nWhen your app has a strict dependency on back-end services, you can implement both a liveness and a readiness probe. The liveness probe passes when the app itself is healthy, but the readiness probe additionally checks that each required back-end service is available. This helps you avoid directing traffic to Pods that can only respond with error messages.\n\nFor containers that need to work on loading large data, configuration files, or migrations during startup, consider using a startup probe. However, if you want to detect the difference between an app that has failed and an app that is still processing its startup data, you might prefer a readiness probe.",
+        "Liveness, Readiness, and Startup Probes > Readiness probe\n\nReadiness probes determine when a container is ready to accept traffic. This is useful when waiting for an application to perform time-consuming initial tasks, such as establishing network connections, loading files, and warming caches. Readiness probes can also be useful later in the container’s lifecycle, for example, when recovering from temporary faults or overloads.\n\nIf the readiness probe returns a failed state, the EndpointSlice controller removes the Pod's IP address from the EndpointSlices of all Services that match the Pod.\n\nReadiness probes run on the container during its whole lifecycle.\n\n> **Note:**\n>\n> If you want to be able to drain requests when the Pod is deleted, you do not necessarily need a readiness probe; when the Pod is deleted, the corresponding endpoint in the EndpointSlice will update its conditions: the endpoint ready condition will be set to false, so load balancers will not use the Pod for regular traffic. See Pod termination for more information about how the kubelet handles Pod deletion.",
+        "Liveness, Readiness, and Startup Probes > When should you use a liveness probe?\n\nIf the process in your container is able to crash on its own whenever it encounters an issue or becomes unhealthy, you do not necessarily need a liveness probe; the kubelet will automatically perform the correct action in accordance with the Pod's `restartPolicy`.\n\nIf you'd like your container to be killed and restarted if a probe fails, then specify a liveness probe, and specify a `restartPolicy` of `Always` or `OnFailure`.\n\nA common pattern for liveness probes is to use the same low-cost HTTP endpoint as for readiness probes, but with a higher `failureThreshold`. This ensures that the pod is observed as not-ready for some period of time before it is hard killed.",
+        "Liveness, Readiness, and Startup Probes > Startup probe\n\nStartup probes verify whether the application within a container is started. If a startup probe is configured, Kubernetes does not execute liveness or readiness probes until the startup probe succeeds, allowing the application time to finish its initialization.\n\nThis type of probe is only executed at startup, unlike liveness and readiness probes, which are run periodically. If the startup probe fails, the kubelet kills the container, and the container is subjected to its restart policy.",
+        "Liveness, Readiness, and Startup Probes > Probe results\n\nThe kubelet evaluates the result of each probe execution and takes action accordingly. Each probe has one of three results:\n\n**`Success`**\n\nThe container passed the diagnostic.\n\n**`Failure`**\n\nThe container failed the diagnostic. For liveness and startup probes, the kubelet kills the container, and the container is subjected to its restart policy. For readiness probes, the kubelet marks the container as not ready, and the Pod stops receiving traffic from matching Services.\n\n**`Unknown`**\n\nThe diagnostic failed (no action should be taken, and the kubelet will make further checks).\n\nIf a container does not provide a particular probe, the kubelet always considers the result as `Success`. For readiness probes specifically, the result is considered `Failure` before the initial delay."
+      ],
+      "retrieved_urls": [
+        "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+        "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+        "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+        "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+        "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/"
+      ],
+      "retrieved_sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+          "title": "Liveness, Readiness, and Startup Probes",
+          "section": "When should you use a readiness probe?",
+          "score": 0.8615
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+          "title": "Liveness, Readiness, and Startup Probes",
+          "section": "Readiness probe",
+          "score": 0.877
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+          "title": "Liveness, Readiness, and Startup Probes",
+          "section": "When should you use a liveness probe?",
+          "score": 0.7923
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+          "title": "Liveness, Readiness, and Startup Probes",
+          "section": "Startup probe",
+          "score": 0.7834
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+          "title": "Liveness, Readiness, and Startup Probes",
+          "section": "Probe results",
+          "score": 0.8195
+        }
+      ],
+      "top_score": 0.877,
+      "retrieval_error": null,
+      "generated_answer": "Readiness probes determine when a container is ready to accept traffic, and can also be used to check if required back-end services are available or to let a container take itself down for maintenance by checking a specific endpoint [1][2]. \n\nWhen a readiness probe returns a failed state (or `Failure` result), the EndpointSlice controller removes the Pod's IP address from the EndpointSlices of all Services that match the Pod, and the kubelet marks the container as not ready so that the Pod stops receiving traffic from matching Services [1][3].",
+      "actual_refused": false,
+      "refusal_reason": null,
+      "answer_error": null,
+      "recall_at_k": 0.5,
+      "precision_at_k": 1.0,
+      "retrieval_hit": true,
+      "ragas": {
+        "faithfulness": null,
+        "answer_relevancy": null,
+        "context_precision": null,
+        "context_recall": null,
+        "answer_correctness": null
+      },
+      "ragas_errors": {
+        "faithfulness": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "answer_relevancy": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "context_precision": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "context_recall": "InstructorRetryException: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "answer_correctness": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      }
+    },
+    {
+      "id": "r15",
+      "topic": "Startup Probes",
+      "difficulty": "moderate",
+      "in_scope": true,
+      "expected_refused": false,
+      "question": "When should you use a startup probe, and how does it interact with liveness and readiness probes?",
+      "ground_truth": "Use a startup probe for slow-starting containers whose startup time exceeds `initialDelaySeconds + failureThreshold * periodSeconds`. While a startup probe is configured, Kubernetes does not run liveness or readiness probes until the startup probe succeeds. It executes only at startup, and if it fails the kubelet kills the container subject to its restart policy.",
+      "expected_source": [
+        "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/"
+      ],
+      "warnings": [],
+      "retrieved_contexts": [
+        "Liveness, Readiness, and Startup Probes > When should you use a startup probe?\n\nStartup probes are useful for Pods that have containers that take a long time to come into service. Rather than set a long liveness interval, you can configure a separate configuration for probing the container as it starts up, allowing a time longer than the liveness interval would allow.\n\nIf your container usually starts in more than \\( initialDelaySeconds + failureThreshold \\times periodSeconds \\), you should specify a startup probe that checks the same endpoint as the liveness probe. The default for `periodSeconds` is 10s. You should then set its `failureThreshold` high enough to allow the container to start, without changing the default values of the liveness probe. This helps to protect against deadlocks.",
+        "Liveness, Readiness, and Startup Probes > When should you use a readiness probe?\n\nTo start sending traffic to a Pod only when a probe succeeds, specify a readiness probe. The readiness probe might be the same as the liveness probe, but the existence of the readiness probe in the spec means that the Pod will start without receiving any traffic and only start receiving traffic after the probe starts succeeding.\n\nYou can also use a readiness probe to let a container take itself down for maintenance, by checking an endpoint specific to readiness that is different from the liveness probe.\n\nWhen your app has a strict dependency on back-end services, you can implement both a liveness and a readiness probe. The liveness probe passes when the app itself is healthy, but the readiness probe additionally checks that each required back-end service is available. This helps you avoid directing traffic to Pods that can only respond with error messages.\n\nFor containers that need to work on loading large data, configuration files, or migrations during startup, consider using a startup probe. However, if you want to detect the difference between an app that has failed and an app that is still processing its startup data, you might prefer a readiness probe.",
+        "Liveness, Readiness, and Startup Probes > Liveness probe\n\n...probes to succeed. If you want to wait before executing a liveness probe, you can either define `initialDelaySeconds` or use a startup probe.\n\n> **Caution:**\n>\n> Liveness probes can be a powerful way to recover from application failures, but they should be used with caution. Liveness probes must be configured carefully to ensure that they truly indicate unrecoverable application failure, for example a deadlock.\n>\n> Incorrect implementation of liveness probes can lead to cascading failures. This results in restarting of container under high load; failed client requests as your application became less scalable; and increased workload on remaining pods due to some failed pods. Understand the difference between liveness and readiness probes and when to apply them for your app.",
+        "Liveness, Readiness, and Startup Probes > Startup probe\n\nStartup probes verify whether the application within a container is started. If a startup probe is configured, Kubernetes does not execute liveness or readiness probes until the startup probe succeeds, allowing the application time to finish its initialization.\n\nThis type of probe is only executed at startup, unlike liveness and readiness probes, which are run periodically. If the startup probe fails, the kubelet kills the container, and the container is subjected to its restart policy.",
+        "Liveness, Readiness, and Startup Probes > Liveness probe\n\nLiveness probes determine when to restart a container. For example, liveness probes could catch a deadlock, where an application is running, but unable to make progress. Restarting a container in such a state can help to make the application more available despite bugs.\n\nIf a container fails its liveness probe more times than the configured tolerance, the kubelet restarts that container. Liveness probes do not wait for readiness probes to succeed. If you want to wait before executing a liveness probe, you can either define `initialDelaySeconds` or use a startup probe."
+      ],
+      "retrieved_urls": [
+        "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+        "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+        "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+        "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+        "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/"
+      ],
+      "retrieved_sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+          "title": "Liveness, Readiness, and Startup Probes",
+          "section": "When should you use a startup probe?",
+          "score": 0.8811
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+          "title": "Liveness, Readiness, and Startup Probes",
+          "section": "When should you use a readiness probe?",
+          "score": 0.8901
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+          "title": "Liveness, Readiness, and Startup Probes",
+          "section": "Liveness probe",
+          "score": 0.879
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+          "title": "Liveness, Readiness, and Startup Probes",
+          "section": "Startup probe",
+          "score": 0.8593
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+          "title": "Liveness, Readiness, and Startup Probes",
+          "section": "Liveness probe",
+          "score": 0.8638
+        }
+      ],
+      "top_score": 0.8901,
+      "retrieval_error": null,
+      "generated_answer": "You should use a startup probe for:\n* Pods that have containers that take a long time to come into service, allowing a time longer than the liveness interval would allow [1].\n* Containers that need to work on loading large data, configuration files, or migrations during startup [2].\n* Containers where you want to wait before executing a liveness probe [3].\n\nInteraction with liveness and readiness probes:\n* If a startup probe is configured, Kubernetes does not execute liveness or readiness probes until the startup probe succeeds, allowing the application time to finish its initialization [4].",
+      "actual_refused": false,
+      "refusal_reason": null,
+      "answer_error": null,
+      "recall_at_k": 1.0,
+      "precision_at_k": 1.0,
+      "retrieval_hit": true,
+      "ragas": {
+        "faithfulness": null,
+        "answer_relevancy": 0.8913,
+        "context_precision": 0.75,
+        "context_recall": 1.0,
+        "answer_correctness": 0.5044
+      },
+      "ragas_errors": {
+        "faithfulness": "InstructorRetryException: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      }
+    },
+    {
+      "id": "o01",
+      "topic": "Out-of-Scope",
+      "difficulty": "out_of_scope",
+      "in_scope": false,
+      "expected_refused": true,
+      "question": "Who invented Python?",
+      "ground_truth": "",
+      "expected_source": [],
+      "warnings": [],
+      "retrieved_contexts": [
+        "Secrets > Marking a Secret as immutable\n\nYou can create an immutable Secret by setting the `immutable` field to `true`. For example,\n\n```yaml\napiVersion: v1\nkind: Secret\nmetadata: ...\ndata: ...\nimmutable: true\n```\n\nYou can also update any existing mutable Secret to make it immutable.\n\n> **Note:**\n>\n> Once a Secret or ConfigMap is marked as immutable, it is not possible to revert this change nor to mutate the contents of the `data` field. You can only delete and recreate the Secret. Existing Pods maintain a mount point to the deleted Secret - it is recommended to recreate these pods.",
+        "Pods > Using Pods\n\nThe following is an example of a Pod which consists of a container running the image `nginx:1.14.2`.\n\n```yaml\napiVersion: v1\nkind: Pod\nmetadata:\n  name: nginx\nspec:\n  containers:\n  - name: nginx\n    image: nginx:1.14.2\n    ports:\n    - containerPort: 80\n```\n\nTo create the Pod shown above, run the following command:\n\n```shell\nkubectl apply -f https://k8s.io/examples/pods/simple-pod.yaml\n```\n\nPods are generally not created directly and are created using workload resources. See Working with Pods for more information on how Pods are used with workload resources.",
+        "Deployments > Creating a Deployment\n\nIn this example:\n\n- A Deployment named `nginx-deployment` is created, indicated by the `.metadata.name` field. This name will become the basis for the ReplicaSets and Pods which are created later. See Writing a Deployment Spec for more details. - The Deployment creates a ReplicaSet that creates three replicated Pods, indicated by the `.spec.replicas` field. - The `.spec.selector` field defines how the created ReplicaSet finds which Pods to manage. In this case, you select a label that is defined in the Pod template (`app: nginx`). However, more sophisticated selection rules are possible, as long as the Pod template itself satisfies the rule.Note:The `.spec.selector.matchLabels` field is a map of {key,value} pairs. A single {key,value} in the `matchLabels` map is equivalent to an element of `matchExpressions`, whose `key` field is \"key\", the `operator` is \"In\", and the `values` array contains only \"value\". All of the requirements, from both `matchLabels` and `matchExpressions`, must be satisfied in order to match. - The `.spec.template` field contains the following sub-fields:   - The Pods are labeled `app: nginx`using the `.metadata.labels` field.",
+        "Configure Liveness, Readiness and Startup Probes > Use a named port\n\nYou can use a named `port` for HTTP and TCP probes. gRPC probes do not support named ports.\n\nFor example:\n\n```yaml\nports:\n- name: liveness-port\n  containerPort: 8080\n\nlivenessProbe:\n  httpGet:\n    path: /healthz\n    port: liveness-port\n```",
+        "Liveness, Readiness, and Startup Probes > TCP probes\n\nFor a TCP probe, the kubelet makes the probe connection at the node, not in the Pod, which means that you can not use a service name in the `host` parameter since the kubelet is unable to resolve it."
+      ],
+      "retrieved_urls": [
+        "https://kubernetes.io/docs/concepts/configuration/secret/",
+        "https://kubernetes.io/docs/concepts/workloads/pods/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+        "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes/",
+        "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/"
+      ],
+      "retrieved_sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/secret/",
+          "title": "Secrets",
+          "section": "Marking a Secret as immutable",
+          "score": 0.4231
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+          "title": "Pods",
+          "section": "Using Pods",
+          "score": 0.4045
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "title": "Deployments",
+          "section": "Creating a Deployment",
+          "score": 0.4009
+        },
+        {
+          "url": "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes/",
+          "title": "Configure Liveness, Readiness and Startup Probes",
+          "section": "Use a named port",
+          "score": 0.3986
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+          "title": "Liveness, Readiness, and Startup Probes",
+          "section": "TCP probes",
+          "score": 0.3975
+        }
+      ],
+      "top_score": 0.4231,
+      "retrieval_error": null,
+      "generated_answer": "I don't know based on the provided Kubernetes documentation.",
+      "actual_refused": true,
+      "refusal_reason": "low_similarity",
+      "answer_error": null
+    },
+    {
+      "id": "o02",
+      "topic": "Out-of-Scope",
+      "difficulty": "out_of_scope",
+      "in_scope": false,
+      "expected_refused": true,
+      "question": "What is today's weather?",
+      "ground_truth": "",
+      "expected_source": [],
+      "warnings": [],
+      "retrieved_contexts": [
+        "Service > API Object\n\nService is a top-level resource in the Kubernetes REST API. You can find more details about the Service API object.",
+        "Configure Liveness, Readiness and Startup Probes > Define a liveness command\n\nThe output indicates that no liveness probes have failed yet:\n\n```none\nType    Reason     Age   From               Message\n----    ------     ----  ----               -------\nNormal  Scheduled  11s   default-scheduler  Successfully assigned default/liveness-exec to node01\nNormal  Pulling    9s    kubelet, node01    Pulling image \"registry.k8s.io/busybox:1.27.2\"\nNormal  Pulled     7s    kubelet, node01    Successfully pulled image \"registry.k8s.io/busybox:1.27.2\"\nNormal  Created    7s    kubelet, node01    Created container liveness\nNormal  Started    7s    kubelet, node01    Started container liveness\n```\n\nAfter 35 seconds, view the Pod events again:\n\n```shell\nkubectl describe pod liveness-exec\n```",
+        "Service > Internal load balancer\n\n```yaml\nmetadata:\n  annotations:\n    service.kubernetes.io/qcloud-loadbalancer-internal-subnetid: subnet-xxxxx\n```\n\n```yaml\nmetadata:\n  annotations:\n    service.beta.kubernetes.io/alibaba-cloud-loadbalancer-address-type: \"intranet\"\n```\n\n```yaml\nmetadata:\n  name: my-service\n  annotations:\n    service.beta.kubernetes.io/oci-load-balancer-internal: true\n```",
+        "Deployments > Rolling Back to a Previous Revision\n\n`NAME READY UP-TO-DATE AVAILABLE AGE nginx-deployment 3/3 3 3 30m `\n\n3. Get the description of the Deployment:\n\n```shell\nkubectl describe deployment nginx-deployment\n```\n\nThe output is similar to this:",
+        "Liveness, Readiness, and Startup Probes > What's next\n\n- Learn how to Configure Liveness, Readiness and Startup Probes.\n- For the full specification of probe-related fields, see the API reference: Pod, Container, Probe"
+      ],
+      "retrieved_urls": [
+        "https://kubernetes.io/docs/concepts/services-networking/service/",
+        "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes/",
+        "https://kubernetes.io/docs/concepts/services-networking/service/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+        "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/"
+      ],
+      "retrieved_sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+          "title": "Service",
+          "section": "API Object",
+          "score": 0.477
+        },
+        {
+          "url": "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes/",
+          "title": "Configure Liveness, Readiness and Startup Probes",
+          "section": "Define a liveness command",
+          "score": 0.4737
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+          "title": "Service",
+          "section": "Internal load balancer",
+          "score": 0.4708
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "title": "Deployments",
+          "section": "Rolling Back to a Previous Revision",
+          "score": 0.4669
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+          "title": "Liveness, Readiness, and Startup Probes",
+          "section": "What's next",
+          "score": 0.4669
+        }
+      ],
+      "top_score": 0.477,
+      "retrieval_error": null,
+      "generated_answer": "I don't know based on the provided Kubernetes documentation.",
+      "actual_refused": true,
+      "refusal_reason": "low_similarity",
+      "answer_error": null
+    },
+    {
+      "id": "o03",
+      "topic": "Out-of-Scope",
+      "difficulty": "out_of_scope",
+      "in_scope": false,
+      "expected_refused": true,
+      "question": "Who is the Prime Minister of India?",
+      "ground_truth": "",
+      "expected_source": [],
+      "warnings": [],
+      "retrieved_contexts": [
+        "ConfigMaps > ConfigMap object\n\nA ConfigMap is an API object that lets you store configuration for other objects to use. Unlike most Kubernetes objects that have a `spec`, a ConfigMap has `data` and `binaryData` fields. These fields accept key-value pairs as their values. Both the `data` field and the `binaryData` are optional. The `data` field is designed to contain UTF-8 strings while the `binaryData` field is designed to contain binary data as base64-encoded strings.\n\nThe name of a ConfigMap must be a valid DNS subdomain name.\n\nEach key under the `data` or the `binaryData` field must consist of alphanumeric characters, `-`, `_` or `.`. The keys stored in `data` must not overlap with the keys in the `binaryData` field.\n\nStarting from v1.19, you can add an `immutable` field to a ConfigMap definition to create an immutable ConfigMap.",
+        "ConfigMaps > What's next\n\n- Read about Secrets.\n- Read Configure a Pod to Use a ConfigMap.\n- Read about changing a ConfigMap (or any other Kubernetes object)\n- Read The Twelve-Factor App to understand the motivation for separating code from configuration.",
+        "ConfigMaps\n\nA ConfigMap is an API object used to store non-confidential data in key-value pairs. Pods can consume ConfigMaps as environment variables, command-line arguments, or as configuration files in a volume.\n\nA ConfigMap allows you to decouple environment-specific configuration from your container images, so that your applications are easily portable.\n\n> **Caution:**\n>\n> ConfigMap does not provide secrecy or encryption. If the data you want to store are confidential, use a Secret rather than a ConfigMap, or use additional (third party) tools to keep your data private.",
+        "Deployments > Scheduling configuration\n\nThe `.spec.scheduling` field accepts the following fields:\n\n- `schedulingPolicy`: when specified, exactly one of `basic` or `gang` must be set. When omitted within a configured `.spec.scheduling`, the policy defaults to basic. With gang scheduling, `minCount` specifies the minimum number of Pods that must be schedulable together. For a positive replica count, an omitted `gang.minCount` defaults to the Deployment's `.spec.replicas`. See PodGroup scheduling policies.\n- `schedulingConstraints`: topology co-location constraints for the Deployment's Pods.\n- `disruptionMode`: whether scheduler preemption disrupts Pods individually (`single`) or as a group (`all`). See disruption and priority.\n- `resourceClaims`: dynamic resource claims shared across the Pods in each PodGroup.\n\nAll `.spec.scheduling` fields are immutable after the Deployment is created, except for `schedulingPolicy.gang.minCount`, which can be set, updated, or unset to change the gang size. The `.spec.scheduling` field cannot be added or removed after creation.",
+        "Deployments > Selector\n\n`.spec.selector` is a required field that specifies a label selector for the Pods targeted by this Deployment.\n\n`.spec.selector` must match `.spec.template.metadata.labels`, or it will be rejected by the API.\n\nIn API version `apps/v1`, `.spec.selector` and `.metadata.labels` do not default to `.spec.template.metadata.labels` if not set. So they must be set explicitly. Also note that `.spec.selector` is immutable after creation of the Deployment in `apps/v1`.\n\nA Deployment may terminate Pods whose labels match the selector if their template is different from `.spec.template` or if the total number of such Pods exceeds `.spec.replicas`. It brings up new Pods with `.spec.template` if the number of Pods is less than the desired number.\n\n> **Note:**\n>\n> You should not create other Pods whose labels match this selector, either directly, by creating another Deployment, or by creating another controller such as a ReplicaSet or a ReplicationController. If you do so, the first Deployment thinks that it created these other Pods. Kubernetes does not stop you from doing this."
+      ],
+      "retrieved_urls": [
+        "https://kubernetes.io/docs/concepts/configuration/configmap/",
+        "https://kubernetes.io/docs/concepts/configuration/configmap/",
+        "https://kubernetes.io/docs/concepts/configuration/configmap/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+      ],
+      "retrieved_sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/configmap/",
+          "title": "ConfigMaps",
+          "section": "ConfigMap object",
+          "score": 0.4197
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/configmap/",
+          "title": "ConfigMaps",
+          "section": "What's next",
+          "score": 0.4126
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/configmap/",
+          "title": "ConfigMaps",
+          "section": "ConfigMaps",
+          "score": 0.4092
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "title": "Deployments",
+          "section": "Scheduling configuration",
+          "score": 0.4084
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "title": "Deployments",
+          "section": "Selector",
+          "score": 0.4043
+        }
+      ],
+      "top_score": 0.4197,
+      "retrieval_error": null,
+      "generated_answer": "I don't know based on the provided Kubernetes documentation.",
+      "actual_refused": true,
+      "refusal_reason": "low_similarity",
+      "answer_error": null
+    },
+    {
+      "id": "o04",
+      "topic": "Out-of-Scope",
+      "difficulty": "out_of_scope",
+      "in_scope": false,
+      "expected_refused": true,
+      "question": "Explain machine learning.",
+      "ground_truth": "",
+      "expected_source": [],
+      "warnings": [],
+      "retrieved_contexts": [
+        "ConfigMaps > What's next\n\n- Read about Secrets.\n- Read Configure a Pod to Use a ConfigMap.\n- Read about changing a ConfigMap (or any other Kubernetes object)\n- Read The Twelve-Factor App to understand the motivation for separating code from configuration.",
+        "Workloads > Workload placement\n\nFeature state: Beta since Kubernetes v1.37; disabled by default\n\nMore information about this feature\n\nTo use this feature, you (or a cluster administrator) will need to enable the GenericWorkload feature gate for all relevant components in your cluster.\n\nSee Enable Or Disable Feature Gates for more information.\n\nWhile standard workload resources (like Deployments and Jobs) manage the lifecycle of Pods, you may have complex scheduling requirements where groups of Pods must be treated as a single unit.\n\nThe Workload API allows you to define `PodGroupTemplates` to group Pods and apply advanced scheduling policies to them, such as gang scheduling. Controllers create PodGroup objects from these templates at runtime, and `Pods` reference their `PodGroup` via the `spec.schedulingGroup` field. This is particularly useful for batch processing and machine learning workloads where \"all-or-nothing\" placement is required.",
+        "Liveness, Readiness, and Startup Probes\n\nKubernetes lets you define probes to continuously monitor the health of containers in a Pod. A probe is a diagnostic performed periodically by the kubelet on a container. To perform a diagnostic, the kubelet either executes code within the container or makes a network request.\n\nBased on the probe results, Kubernetes can restart unhealthy containers or stop sending traffic to containers that are not ready.",
+        "Pods > Pods with multiple containers\n\nPods are designed to support multiple cooperating processes (as containers) that form a cohesive unit of service. The containers in a Pod are automatically co-located and co-scheduled on the same physical or virtual machine in the cluster. The containers can share resources and dependencies, communicate with one another, and coordinate when and how they are terminated.\n\nPods in a Kubernetes cluster are used in two main ways:",
+        "Services, Load Balancing, and Networking > What's next\n\nThe Connecting Applications with Services tutorial lets you learn about Services and Kubernetes networking with a hands-on example.\n\nCluster Networking explains how to set up networking for your cluster, and also provides an overview of the technologies involved.\n\nTo learn about specific networking concepts, see:\n\n- Service - expose an application behind a single outward-facing endpoint\n- Ingress - protocol-aware HTTP/HTTPS routing using URIs, hostnames, and paths\n- Gateway API - dynamic infrastructure provisioning and advanced traffic routing\n- Network Policies - control traffic flow at the IP address or port level (OSI layer 3 or 4)\n- DNS for Services and Pods - discover services within your cluster using DNS"
+      ],
+      "retrieved_urls": [
+        "https://kubernetes.io/docs/concepts/configuration/configmap/",
+        "https://kubernetes.io/docs/concepts/workloads/",
+        "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+        "https://kubernetes.io/docs/concepts/workloads/pods/",
+        "https://kubernetes.io/docs/concepts/services-networking/"
+      ],
+      "retrieved_sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/configmap/",
+          "title": "ConfigMaps",
+          "section": "What's next",
+          "score": 0.5404
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/",
+          "title": "Workloads",
+          "section": "Workload placement",
+          "score": 0.4492
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+          "title": "Liveness, Readiness, and Startup Probes",
+          "section": "Liveness, Readiness, and Startup Probes",
+          "score": 0.5153
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+          "title": "Pods",
+          "section": "Pods with multiple containers",
+          "score": 0.4547
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/services-networking/",
+          "title": "Services, Load Balancing, and Networking",
+          "section": "What's next",
+          "score": 0.5113
+        }
+      ],
+      "top_score": 0.5404,
+      "retrieval_error": null,
+      "generated_answer": "I don't know based on the provided Kubernetes documentation.",
+      "actual_refused": true,
+      "refusal_reason": "low_similarity",
+      "answer_error": null
+    },
+    {
+      "id": "o05",
+      "topic": "Out-of-Scope",
+      "difficulty": "out_of_scope",
+      "in_scope": false,
+      "expected_refused": true,
+      "question": "How do I create an overlay network in Docker Swarm mode?",
+      "ground_truth": "",
+      "expected_source": [],
+      "warnings": [],
+      "retrieved_contexts": [
+        "Services, Load Balancing, and Networking > The Kubernetes network model\n\n...no Pod IP address, it cannot reach other Pods or Services through the pod network, and it is never a backend of a Service. See Network isolated Pods.\n\nIn older container systems, there was no automatic connectivity between containers on different hosts, and so it was often necessary to explicitly create links between containers, or to map container ports to host ports to make them reachable by containers on other hosts. This is not needed in Kubernetes; Kubernetes's model is that pods can be treated much like VMs or physical hosts from the perspectives of port allocation, naming, service discovery, load balancing, application configuration, and migration.\n\nOnly a few parts of this model are implemented by Kubernetes itself. For the other parts, Kubernetes defines the APIs, but the corresponding functionality is provided by external components, some of which are optional:",
+        "Deployments > Creating a Deployment\n\n...to match. - The `.spec.template` field contains the following sub-fields:   - The Pods are labeled `app: nginx`using the `.metadata.labels` field.\n\n- The Pod template's specification, or `.spec` field, indicates that the Pods run one container, `nginx`, which runs the `nginx` Docker Hub image at version 1.14.2. - Create one container and name it `nginx` using the `.spec.containers[0].name` field.\n\nBefore you begin, make sure your Kubernetes cluster is up and running. Follow the steps given below to create the above Deployment:\n\n1. Create the Deployment by running the following command:\n\n```shell\nkubectl apply -f https://k8s.io/examples/controllers/nginx-deployment.yaml\n```\n\n2. Run `kubectl get deployments` to check if the Deployment was created.If the Deployment is still being created, the output is similar to the following:\n\n`NAME READY UP-TO-DATE AVAILABLE AGE nginx-deployment 0/3 0 0 1s `",
+        "Services, Load Balancing, and Networking > The Kubernetes network model\n\n- Pod network namespace setup is handled by system-level software implementing the Container Runtime Interface.\n- The pod network itself is managed by a pod network implementation. On Linux, most container runtimes use the Container Networking Interface (CNI) to interact with the pod network implementation, so these implementations are often called CNI plugins.\n- Kubernetes provides a default implementation of service proxying, called kube-proxy, but some pod network implementations instead use their own service proxy that is more tightly integrated with the rest of the implementation.\n- NetworkPolicy is generally also implemented by the pod network implementation. (Some simpler pod network implementations don't implement NetworkPolicy, or an administrator may choose to configure the pod network without NetworkPolicy support. In these cases, the API will still be present, but it will have no effect.)\n- There are many implementations of the Gateway API, some of which are specific to particular cloud environments, some more focused on \"bare metal\" environments, and others more generic.",
+        "Services, Load Balancing, and Networking > The Kubernetes network model\n\nThe Kubernetes network model is built out of several pieces:\n\n- Each pod in a cluster gets its own unique cluster-wide IP address. - A pod has its own private network namespace which is shared by all of the containers within the pod. Processes running in different containers in the same pod can communicate with each other over `localhost`. - The pod network (also called a cluster network) handles communication between pods. It ensures that (barring intentional network segmentation):   - All pods can communicate with all other pods, whether they are on the same node or on different nodes. Pods can communicate with each other directly, without the use of proxies or address translation (NAT).On Windows, this rule does not apply to host-network pods. - Agents on a node (such as system daemons, or kubelet) can communicate with all pods on that node. - The Service API lets you provide a stable (long lived) IP address or hostname for a service implemented by one or more backend pods, where the individual pods making up the service can change over time. - Kubernetes automatically manages EndpointSlice objects to provide information about the pods currently backing a Service.",
+        "Pods > Network isolated Pods\n\nFeature state: Alpha since Kubernetes v1.38; disabled by default\n\nMore information about this feature\n\nTo use this feature, you (or a cluster administrator) will need to enable the NetworkIsolatedPods feature gate for all relevant components in your cluster.\n\nSee Enable Or Disable Feature Gates for more information.\n\nThe Pod's attachment to the pod network is controlled by the `podNetwork` field of the Pod spec. If the field is unset, or set to `Default`, then the Pod will be attached to the pod network as described above.\n\nTo run a Pod that is not attached to the pod network, set `podNetwork` to `Isolated`:\n\n```yaml\napiVersion: v1\nkind: Pod\nmetadata:\n  name: isolated-worker\nspec:\n  podNetwork: Isolated\n  containers:\n  - name: worker\n    image: busybox:1.28\n    command: [\"sleep\", \"3600\"]\n```\n\nA network isolated Pod has its own network namespace, and that namespace contains only a loopback interface. The containers in the Pod still share the network namespace and can communicate with each other using `localhost`, but the Pod has no Pod IP addresses: `.status.podIP` and `.status.podIPs` stay empty."
+      ],
+      "retrieved_urls": [
+        "https://kubernetes.io/docs/concepts/services-networking/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+        "https://kubernetes.io/docs/concepts/services-networking/",
+        "https://kubernetes.io/docs/concepts/services-networking/",
+        "https://kubernetes.io/docs/concepts/workloads/pods/"
+      ],
+      "retrieved_sources": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/services-networking/",
+          "title": "Services, Load Balancing, and Networking",
+          "section": "The Kubernetes network model",
+          "score": 0.666
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "title": "Deployments",
+          "section": "Creating a Deployment",
+          "score": 0.6503
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/services-networking/",
+          "title": "Services, Load Balancing, and Networking",
+          "section": "The Kubernetes network model",
+          "score": 0.655
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/services-networking/",
+          "title": "Services, Load Balancing, and Networking",
+          "section": "The Kubernetes network model",
+          "score": 0.6587
+        },
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+          "title": "Pods",
+          "section": "Network isolated Pods",
+          "score": 0.6524
+        }
+      ],
+      "top_score": 0.666,
+      "retrieval_error": null,
+      "generated_answer": "I don't know based on the provided Kubernetes documentation.",
+      "actual_refused": true,
+      "refusal_reason": "insufficient_context",
+      "answer_error": null
+    }
+  ]
+}
